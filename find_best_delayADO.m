@@ -1,5 +1,3 @@
-% --- Helper Functions ---
-
 function [best_delay, best_ig] = find_best_delayADO(data, candidate_delays)
     % Determines which candidate delay produces the largest expected prediction change.
     params_old = sig_fitADO(data.delay, data.choice);
