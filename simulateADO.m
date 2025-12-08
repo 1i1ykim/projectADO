@@ -1,5 +1,3 @@
-% --- Save this as a new file: simulateADO.m ---
-
 function [data, history] = simulateADO(initial_data, true_params, candidate_delays, n_sim_trials, strategy)
     
     % Initialize
