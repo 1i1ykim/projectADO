@@ -1,6 +1,6 @@
 function data = pull_dataADO()
     % Parses a behavioral log file to extract delays and choices.
-    file_path = "/Users/lily/Desktop/senior_project/data/R895-2025-07-15-RRow-behavior.txt";
+    file_path = "/FILEPATH/R895-2025-07-15-RRow-behavior.txt";
     
     offer_pattern = 'OFFER PRESENTED: (\d+) s at OZ \d';
     accept_pattern = 'ACCEPT: \d+ s to reward';
