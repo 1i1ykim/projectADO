@@ -1,0 +1,2753 @@
+56.849: Session start
+56.851: Exit Zone 0.
+56.851: Enter Zone 9.
+57.522: OFFER PRESENTED: 29 s at OZ 1
+57.522: Exit Zone 9.
+57.522: Enter Zone 5.
+58.522: OFFER ZONE: 29 s to reward
+59.558: OFFER ZONE: 29 s to reward
+60.592: OFFER ZONE: 29 s to reward
+61.624: OFFER ZONE: 29 s to reward
+62.660: OFFER ZONE: 29 s to reward
+63.696: OFFER ZONE: 29 s to reward
+64.729: OFFER ZONE: 29 s to reward
+65.763: OFFER ZONE: 29 s to reward
+66.464: SKIP out of OZ 1
+66.464: Exit Zone 5.
+66.464: Enter Zone 9.
+67.831: Exit Zone 9.
+67.831: Enter Zone 8.
+74.073: Exit Zone 8.
+74.073: Enter Zone 4.
+78.811: Exit Zone 4.
+78.811: Enter Zone 8.
+79.876: Exit Zone 8.
+79.876: Enter Zone 9.
+80.812: Exit Zone 9.
+80.812: Enter Zone 7.
+82.547: STEP solar arc
+87.985: Exit Zone 7.
+87.985: Enter Zone 3.
+95.591: Exit Zone 3.
+95.591: Enter Zone 7.
+96.761: Exit Zone 7.
+96.761: Enter Zone 9.
+97.628: OFFER PRESENTED: 30 s at OZ 2
+97.628: Exit Zone 9.
+97.628: Enter Zone 6.
+98.630: OFFER ZONE: 30 s to reward
+99.031: ACCEPT: 30 s to reward in WZ 2
+99.031: Exit Zone 6.
+99.031: Enter Zone 2.
+100.031: WAIT ZONE: 30 s to reward
+101.030: WAIT ZONE: 29 s to reward
+102.064: WAIT ZONE: 28 s to reward
+103.099: WAIT ZONE: 27 s to reward
+104.102: WAIT ZONE: 26 s to reward
+105.134: WAIT ZONE: 25 s to reward
+106.137: WAIT ZONE: 24 s to reward
+107.139: WAIT ZONE: 23 s to reward
+108.139: WAIT ZONE: 22 s to reward
+108.271: STEP solar arc
+109.174: WAIT ZONE: 21 s to reward
+110.173: WAIT ZONE: 20 s to reward
+111.192: WAIT ZONE: 19 s to reward
+112.209: WAIT ZONE: 18 s to reward
+113.209: WAIT ZONE: 17 s to reward
+114.212: WAIT ZONE: 16 s to reward
+115.245: WAIT ZONE: 15 s to reward
+116.248: WAIT ZONE: 14 s to reward
+117.249: WAIT ZONE: 13 s to reward
+118.281: WAIT ZONE: 12 s to reward
+119.315: WAIT ZONE: 11 s to reward
+120.317: WAIT ZONE: 10 s to reward
+121.318: WAIT ZONE: 9 s to reward
+122.352: WAIT ZONE: 8 s to reward
+123.386: WAIT ZONE: 7 s to reward
+124.388: WAIT ZONE: 6 s to reward
+125.391: WAIT ZONE: 5 s to reward
+126.390: WAIT ZONE: 4 s to reward
+127.391: WAIT ZONE: 3 s to reward
+128.392: WAIT ZONE: 2 s to reward
+129.394: WAIT ZONE: 1 s to reward
+129.435: REWARD: 2 pellets in WZ 2.
+133.999: STEP solar arc
+140.003: Exit Zone 2.
+140.003: Enter Zone 6.
+142.272: Exit Zone 6.
+142.272: Enter Zone 9.
+142.974: OFFER PRESENTED: 5 s at OZ 3
+142.974: Exit Zone 9.
+142.974: Enter Zone 7.
+143.975: OFFER ZONE: 5 s to reward
+144.610: ACCEPT: 5 s to reward in WZ 3
+144.610: Exit Zone 7.
+144.610: Enter Zone 3.
+145.610: WAIT ZONE: 5 s to reward
+146.643: WAIT ZONE: 4 s to reward
+147.647: WAIT ZONE: 3 s to reward
+148.649: WAIT ZONE: 2 s to reward
+149.681: WAIT ZONE: 1 s to reward
+149.727: REWARD: 3 pellets in WZ 3.
+159.723: STEP solar arc
+169.701: Exit Zone 3.
+169.701: Enter Zone 7.
+170.771: Exit Zone 7.
+170.771: Enter Zone 9.
+171.435: OFFER PRESENTED: 32 s at OZ 4
+171.435: Exit Zone 9.
+171.435: Enter Zone 8.
+172.436: OFFER ZONE: 32 s to reward
+173.405: SKIP out of OZ 4
+173.405: Exit Zone 8.
+173.405: Enter Zone 9.
+174.205: OFFER PRESENTED: 24 s at OZ 1
+174.205: Exit Zone 9.
+174.205: Enter Zone 5.
+175.207: ACCEPT: 24 s to reward in WZ 1
+175.207: Exit Zone 5.
+175.207: Enter Zone 1.
+176.209: WAIT ZONE: 24 s to reward
+177.211: WAIT ZONE: 23 s to reward
+178.209: WAIT ZONE: 22 s to reward
+179.213: WAIT ZONE: 21 s to reward
+180.211: WAIT ZONE: 20 s to reward
+181.215: WAIT ZONE: 19 s to reward
+182.245: WAIT ZONE: 18 s to reward
+183.280: WAIT ZONE: 17 s to reward
+184.285: WAIT ZONE: 16 s to reward
+185.282: WAIT ZONE: 15 s to reward
+185.451: STEP solar arc
+186.316: WAIT ZONE: 14 s to reward
+187.352: WAIT ZONE: 13 s to reward
+188.354: WAIT ZONE: 12 s to reward
+189.352: WAIT ZONE: 11 s to reward
+190.388: WAIT ZONE: 10 s to reward
+191.389: WAIT ZONE: 9 s to reward
+192.390: WAIT ZONE: 8 s to reward
+193.424: WAIT ZONE: 7 s to reward
+194.459: WAIT ZONE: 6 s to reward
+195.460: WAIT ZONE: 5 s to reward
+196.495: WAIT ZONE: 4 s to reward
+197.494: WAIT ZONE: 3 s to reward
+198.495: WAIT ZONE: 2 s to reward
+199.531: WAIT ZONE: 1 s to reward
+199.576: REWARD: 1 pellets in WZ 1.
+206.905: Exit Zone 1.
+206.905: Enter Zone 5.
+207.673: Exit Zone 5.
+207.673: Enter Zone 9.
+208.243: OFFER PRESENTED: 27 s at OZ 2
+208.243: Exit Zone 9.
+208.243: Enter Zone 6.
+209.273: OFFER ZONE: 27 s to reward
+209.708: ACCEPT: 27 s to reward in WZ 2
+209.708: Exit Zone 6.
+209.708: Enter Zone 2.
+210.741: WAIT ZONE: 27 s to reward
+211.176: STEP solar arc
+211.778: WAIT ZONE: 26 s to reward
+212.809: WAIT ZONE: 25 s to reward
+213.512: QUIT: 24 s to reward
+213.512: Exit Zone 2.
+213.512: Enter Zone 6.
+214.348: Exit Zone 6.
+214.348: Enter Zone 9.
+214.912: OFFER PRESENTED: 18 s at OZ 3
+214.912: Exit Zone 9.
+214.912: Enter Zone 7.
+215.913: OFFER ZONE: 18 s to reward
+216.649: SKIP out of OZ 3
+216.649: Exit Zone 7.
+216.649: Enter Zone 9.
+217.314: OFFER PRESENTED: 17 s at OZ 4
+217.314: Exit Zone 9.
+217.314: Enter Zone 8.
+218.348: OFFER ZONE: 17 s to reward
+218.395: ACCEPT: 17 s to reward in WZ 4
+218.395: Exit Zone 8.
+218.395: Enter Zone 4.
+219.417: WAIT ZONE: 17 s to reward
+220.419: WAIT ZONE: 16 s to reward
+221.419: WAIT ZONE: 15 s to reward
+222.422: WAIT ZONE: 14 s to reward
+223.424: WAIT ZONE: 13 s to reward
+224.458: WAIT ZONE: 12 s to reward
+225.458: WAIT ZONE: 11 s to reward
+226.491: WAIT ZONE: 10 s to reward
+227.528: WAIT ZONE: 9 s to reward
+228.559: WAIT ZONE: 8 s to reward
+229.562: WAIT ZONE: 7 s to reward
+230.596: WAIT ZONE: 6 s to reward
+231.629: WAIT ZONE: 5 s to reward
+232.629: WAIT ZONE: 4 s to reward
+233.630: WAIT ZONE: 3 s to reward
+234.633: WAIT ZONE: 2 s to reward
+235.636: WAIT ZONE: 1 s to reward
+235.681: REWARD: 2 pellets in WZ 4.
+236.903: STEP solar arc
+243.977: Exit Zone 4.
+243.977: Enter Zone 8.
+251.082: Exit Zone 8.
+251.082: Enter Zone 9.
+251.648: OFFER PRESENTED: 30 s at OZ 1
+251.648: Exit Zone 9.
+251.648: Enter Zone 5.
+252.653: OFFER ZONE: 30 s to reward
+253.119: SKIP out of OZ 1
+253.119: Exit Zone 5.
+253.119: Enter Zone 9.
+253.787: OFFER PRESENTED: 14 s at OZ 2
+253.787: Exit Zone 9.
+253.787: Enter Zone 6.
+254.787: OFFER ZONE: 14 s to reward
+255.422: ACCEPT: 14 s to reward in WZ 2
+255.422: Exit Zone 6.
+255.422: Enter Zone 2.
+256.453: WAIT ZONE: 14 s to reward
+257.489: WAIT ZONE: 13 s to reward
+258.490: WAIT ZONE: 12 s to reward
+259.493: WAIT ZONE: 11 s to reward
+260.493: WAIT ZONE: 10 s to reward
+261.493: WAIT ZONE: 9 s to reward
+262.494: WAIT ZONE: 8 s to reward
+262.628: STEP solar arc
+263.497: WAIT ZONE: 7 s to reward
+264.530: WAIT ZONE: 6 s to reward
+265.531: WAIT ZONE: 5 s to reward
+266.532: WAIT ZONE: 4 s to reward
+267.534: WAIT ZONE: 3 s to reward
+268.534: WAIT ZONE: 2 s to reward
+269.534: WAIT ZONE: 1 s to reward
+269.580: REWARD: 2 pellets in WZ 2.
+279.577: Exit Zone 2.
+279.577: Enter Zone 6.
+280.512: Exit Zone 6.
+280.512: Enter Zone 9.
+281.149: OFFER PRESENTED: 23 s at OZ 3
+281.149: Exit Zone 9.
+281.149: Enter Zone 7.
+282.149: OFFER ZONE: 23 s to reward
+282.717: ACCEPT: 23 s to reward in WZ 3
+282.717: Exit Zone 7.
+282.717: Enter Zone 3.
+283.717: WAIT ZONE: 23 s to reward
+284.717: WAIT ZONE: 22 s to reward
+285.751: WAIT ZONE: 21 s to reward
+286.783: WAIT ZONE: 20 s to reward
+287.819: WAIT ZONE: 19 s to reward
+288.355: STEP solar arc
+288.822: WAIT ZONE: 18 s to reward
+289.854: WAIT ZONE: 17 s to reward
+290.856: WAIT ZONE: 16 s to reward
+291.856: WAIT ZONE: 15 s to reward
+292.890: WAIT ZONE: 14 s to reward
+293.893: WAIT ZONE: 13 s to reward
+294.893: WAIT ZONE: 12 s to reward
+295.894: WAIT ZONE: 11 s to reward
+296.927: WAIT ZONE: 10 s to reward
+297.931: WAIT ZONE: 9 s to reward
+298.963: WAIT ZONE: 8 s to reward
+299.967: WAIT ZONE: 7 s to reward
+300.998: WAIT ZONE: 6 s to reward
+302.032: WAIT ZONE: 5 s to reward
+303.038: WAIT ZONE: 4 s to reward
+304.069: WAIT ZONE: 3 s to reward
+305.105: WAIT ZONE: 2 s to reward
+306.137: WAIT ZONE: 1 s to reward
+306.184: REWARD: 3 pellets in WZ 3.
+314.077: STEP solar arc
+324.756: Exit Zone 3.
+324.756: Enter Zone 7.
+326.594: Exit Zone 7.
+326.594: Enter Zone 9.
+327.260: OFFER PRESENTED: 19 s at OZ 4
+327.260: Exit Zone 9.
+327.260: Enter Zone 8.
+328.260: OFFER ZONE: 19 s to reward
+328.359: ACCEPT: 19 s to reward in WZ 4
+328.359: Exit Zone 8.
+328.359: Enter Zone 4.
+329.360: WAIT ZONE: 19 s to reward
+330.396: WAIT ZONE: 18 s to reward
+331.430: WAIT ZONE: 17 s to reward
+332.463: WAIT ZONE: 16 s to reward
+333.498: WAIT ZONE: 15 s to reward
+334.500: WAIT ZONE: 14 s to reward
+335.500: WAIT ZONE: 13 s to reward
+336.536: WAIT ZONE: 12 s to reward
+337.537: WAIT ZONE: 11 s to reward
+338.537: WAIT ZONE: 10 s to reward
+339.537: WAIT ZONE: 9 s to reward
+339.807: STEP solar arc
+340.572: WAIT ZONE: 8 s to reward
+341.572: WAIT ZONE: 7 s to reward
+342.608: WAIT ZONE: 6 s to reward
+343.611: WAIT ZONE: 5 s to reward
+344.610: WAIT ZONE: 4 s to reward
+345.643: WAIT ZONE: 3 s to reward
+346.644: WAIT ZONE: 2 s to reward
+347.648: WAIT ZONE: 1 s to reward
+347.691: REWARD: 2 pellets in WZ 4.
+358.323: Exit Zone 4.
+358.323: Enter Zone 8.
+359.189: Exit Zone 8.
+359.189: Enter Zone 9.
+359.689: OFFER PRESENTED: 7 s at OZ 1
+359.689: Exit Zone 9.
+359.689: Enter Zone 5.
+360.723: OFFER ZONE: 7 s to reward
+361.092: ACCEPT: 7 s to reward in WZ 1
+361.092: Exit Zone 5.
+361.092: Enter Zone 1.
+362.092: WAIT ZONE: 7 s to reward
+363.095: WAIT ZONE: 6 s to reward
+364.094: WAIT ZONE: 5 s to reward
+365.129: WAIT ZONE: 4 s to reward
+365.528: STEP solar arc
+366.133: WAIT ZONE: 3 s to reward
+367.132: WAIT ZONE: 2 s to reward
+368.133: WAIT ZONE: 1 s to reward
+368.176: REWARD: 1 pellets in WZ 1.
+383.413: Exit Zone 1.
+383.413: Enter Zone 5.
+384.114: Exit Zone 5.
+384.114: Enter Zone 9.
+384.783: OFFER PRESENTED: 20 s at OZ 2
+384.783: Exit Zone 9.
+384.783: Enter Zone 6.
+385.816: OFFER ZONE: 20 s to reward
+386.018: ACCEPT: 20 s to reward in WZ 2
+386.018: Exit Zone 6.
+386.018: Enter Zone 2.
+387.050: WAIT ZONE: 20 s to reward
+388.053: WAIT ZONE: 19 s to reward
+389.086: WAIT ZONE: 18 s to reward
+390.121: WAIT ZONE: 17 s to reward
+391.154: WAIT ZONE: 16 s to reward
+391.256: STEP solar arc
+392.159: WAIT ZONE: 15 s to reward
+393.157: WAIT ZONE: 14 s to reward
+394.158: WAIT ZONE: 13 s to reward
+395.191: WAIT ZONE: 12 s to reward
+396.195: WAIT ZONE: 11 s to reward
+397.227: WAIT ZONE: 10 s to reward
+398.261: WAIT ZONE: 9 s to reward
+399.264: WAIT ZONE: 8 s to reward
+400.296: WAIT ZONE: 7 s to reward
+401.332: WAIT ZONE: 6 s to reward
+402.365: WAIT ZONE: 5 s to reward
+403.367: WAIT ZONE: 4 s to reward
+404.401: WAIT ZONE: 3 s to reward
+405.435: WAIT ZONE: 2 s to reward
+406.438: WAIT ZONE: 1 s to reward
+406.480: REWARD: 2 pellets in WZ 2.
+412.145: Exit Zone 2.
+412.145: Enter Zone 6.
+413.046: Exit Zone 6.
+413.046: Enter Zone 9.
+413.712: OFFER PRESENTED: 38 s at OZ 3
+413.712: Exit Zone 9.
+413.712: Enter Zone 7.
+414.745: OFFER ZONE: 38 s to reward
+415.779: SKIP out of OZ 3
+415.779: Exit Zone 7.
+415.779: Enter Zone 9.
+416.447: OFFER PRESENTED: 33 s at OZ 4
+416.447: Exit Zone 9.
+416.447: Enter Zone 8.
+416.982: STEP solar arc
+417.452: OFFER ZONE: 33 s to reward
+418.482: OFFER ZONE: 33 s to reward
+418.524: SKIP out of OZ 4
+418.524: Exit Zone 8.
+418.524: Enter Zone 9.
+418.750: Exit Zone 9.
+418.750: Enter Zone 8.
+421.521: Exit Zone 8.
+421.521: Enter Zone 9.
+424.720: OFFER PRESENTED: 37 s at OZ 1
+424.720: Exit Zone 9.
+424.720: Enter Zone 5.
+425.755: OFFER ZONE: 37 s to reward
+426.793: OFFER ZONE: 37 s to reward
+427.827: OFFER ZONE: 37 s to reward
+428.861: OFFER ZONE: 37 s to reward
+429.894: OFFER ZONE: 37 s to reward
+430.194: SKIP out of OZ 1
+430.194: Exit Zone 5.
+430.194: Enter Zone 9.
+430.796: OFFER PRESENTED: 29 s at OZ 2
+430.796: Exit Zone 9.
+430.796: Enter Zone 6.
+431.797: OFFER ZONE: 29 s to reward
+432.833: OFFER ZONE: 29 s to reward
+433.566: SKIP out of OZ 2
+433.566: Exit Zone 6.
+433.566: Enter Zone 9.
+434.166: OFFER PRESENTED: 28 s at OZ 3
+434.166: Exit Zone 9.
+434.166: Enter Zone 7.
+435.166: OFFER ZONE: 28 s to reward
+435.403: ACCEPT: 28 s to reward in WZ 3
+435.403: Exit Zone 7.
+435.403: Enter Zone 3.
+436.402: WAIT ZONE: 28 s to reward
+437.434: WAIT ZONE: 27 s to reward
+438.468: WAIT ZONE: 26 s to reward
+439.504: WAIT ZONE: 25 s to reward
+440.536: WAIT ZONE: 24 s to reward
+441.573: WAIT ZONE: 23 s to reward
+442.575: WAIT ZONE: 22 s to reward
+442.706: STEP solar arc
+443.608: WAIT ZONE: 21 s to reward
+444.609: WAIT ZONE: 20 s to reward
+445.643: WAIT ZONE: 19 s to reward
+446.645: WAIT ZONE: 18 s to reward
+447.678: WAIT ZONE: 17 s to reward
+448.713: WAIT ZONE: 16 s to reward
+449.747: WAIT ZONE: 15 s to reward
+450.748: WAIT ZONE: 14 s to reward
+451.752: WAIT ZONE: 13 s to reward
+452.784: WAIT ZONE: 12 s to reward
+453.785: WAIT ZONE: 11 s to reward
+454.784: WAIT ZONE: 10 s to reward
+455.820: WAIT ZONE: 9 s to reward
+456.821: WAIT ZONE: 8 s to reward
+457.823: WAIT ZONE: 7 s to reward
+458.826: WAIT ZONE: 6 s to reward
+459.857: WAIT ZONE: 5 s to reward
+460.857: WAIT ZONE: 4 s to reward
+461.859: WAIT ZONE: 3 s to reward
+462.861: WAIT ZONE: 2 s to reward
+463.895: WAIT ZONE: 1 s to reward
+463.935: REWARD: 3 pellets in WZ 3.
+468.433: STEP solar arc
+480.780: Exit Zone 3.
+480.780: Enter Zone 7.
+481.513: Exit Zone 7.
+481.513: Enter Zone 9.
+482.112: OFFER PRESENTED: 27 s at OZ 4
+482.112: Exit Zone 9.
+482.112: Enter Zone 8.
+483.147: OFFER ZONE: 27 s to reward
+484.180: OFFER ZONE: 27 s to reward
+484.815: SKIP out of OZ 4
+484.815: Exit Zone 8.
+484.815: Enter Zone 9.
+485.953: OFFER PRESENTED: 3 s at OZ 1
+485.953: Exit Zone 9.
+485.953: Enter Zone 5.
+486.951: OFFER ZONE: 3 s to reward
+487.485: ACCEPT: 3 s to reward in WZ 1
+487.485: Exit Zone 5.
+487.485: Enter Zone 1.
+488.519: WAIT ZONE: 3 s to reward
+489.520: WAIT ZONE: 2 s to reward
+490.523: WAIT ZONE: 1 s to reward
+490.565: REWARD: 1 pellets in WZ 1.
+494.161: STEP solar arc
+501.431: Exit Zone 1.
+501.431: Enter Zone 5.
+502.771: Exit Zone 5.
+502.771: Enter Zone 9.
+503.405: OFFER PRESENTED: 6 s at OZ 2
+503.405: Exit Zone 9.
+503.405: Enter Zone 6.
+504.402: OFFER ZONE: 6 s to reward
+504.669: ACCEPT: 6 s to reward in WZ 2
+504.669: Exit Zone 6.
+504.669: Enter Zone 2.
+505.669: WAIT ZONE: 6 s to reward
+506.672: WAIT ZONE: 5 s to reward
+507.673: WAIT ZONE: 4 s to reward
+508.672: WAIT ZONE: 3 s to reward
+509.708: WAIT ZONE: 2 s to reward
+510.709: WAIT ZONE: 1 s to reward
+510.751: REWARD: 2 pellets in WZ 2.
+518.684: Exit Zone 2.
+518.684: Enter Zone 6.
+519.619: Exit Zone 6.
+519.619: Enter Zone 9.
+519.884: STEP solar arc
+520.319: OFFER PRESENTED: 19 s at OZ 3
+520.319: Exit Zone 9.
+520.319: Enter Zone 7.
+521.320: OFFER ZONE: 19 s to reward
+522.218: ACCEPT: 19 s to reward in WZ 3
+522.218: Exit Zone 7.
+522.218: Enter Zone 3.
+523.220: WAIT ZONE: 19 s to reward
+524.220: WAIT ZONE: 18 s to reward
+525.225: WAIT ZONE: 17 s to reward
+526.223: WAIT ZONE: 16 s to reward
+527.224: WAIT ZONE: 15 s to reward
+528.258: WAIT ZONE: 14 s to reward
+529.259: WAIT ZONE: 13 s to reward
+530.263: WAIT ZONE: 12 s to reward
+531.294: WAIT ZONE: 11 s to reward
+532.296: WAIT ZONE: 10 s to reward
+533.329: WAIT ZONE: 9 s to reward
+534.332: WAIT ZONE: 8 s to reward
+535.333: WAIT ZONE: 7 s to reward
+536.335: WAIT ZONE: 6 s to reward
+537.367: WAIT ZONE: 5 s to reward
+538.402: WAIT ZONE: 4 s to reward
+539.437: WAIT ZONE: 3 s to reward
+540.436: WAIT ZONE: 2 s to reward
+541.471: WAIT ZONE: 1 s to reward
+541.515: REWARD: 3 pellets in WZ 3.
+545.610: STEP solar arc
+552.751: Exit Zone 3.
+552.751: Enter Zone 7.
+553.750: Exit Zone 7.
+553.750: Enter Zone 9.
+554.453: OFFER PRESENTED: 38 s at OZ 4
+554.453: Exit Zone 9.
+554.453: Enter Zone 8.
+555.455: OFFER ZONE: 38 s to reward
+556.323: SKIP out of OZ 4
+556.323: Exit Zone 8.
+556.323: Enter Zone 9.
+556.956: OFFER PRESENTED: 23 s at OZ 1
+556.956: Exit Zone 9.
+556.956: Enter Zone 5.
+557.955: OFFER ZONE: 23 s to reward
+558.990: OFFER ZONE: 23 s to reward
+559.124: SKIP out of OZ 1
+559.124: Exit Zone 5.
+559.124: Enter Zone 9.
+559.790: OFFER PRESENTED: 37 s at OZ 2
+559.790: Exit Zone 9.
+559.790: Enter Zone 6.
+560.791: OFFER ZONE: 37 s to reward
+561.691: SKIP out of OZ 2
+561.691: Exit Zone 6.
+561.691: Enter Zone 9.
+562.327: OFFER PRESENTED: 24 s at OZ 3
+562.327: Exit Zone 9.
+562.327: Enter Zone 7.
+563.326: OFFER ZONE: 24 s to reward
+564.364: OFFER ZONE: 24 s to reward
+564.597: SKIP out of OZ 3
+564.597: Exit Zone 7.
+564.597: Enter Zone 9.
+564.798: Exit Zone 9.
+564.798: Enter Zone 7.
+564.962: Exit Zone 7.
+564.962: Enter Zone 9.
+565.664: OFFER PRESENTED: 24 s at OZ 4
+565.664: Exit Zone 9.
+565.664: Enter Zone 8.
+566.597: ACCEPT: 24 s to reward in WZ 4
+566.597: Exit Zone 8.
+566.597: Enter Zone 4.
+567.600: WAIT ZONE: 24 s to reward
+568.633: WAIT ZONE: 23 s to reward
+569.668: WAIT ZONE: 22 s to reward
+570.667: WAIT ZONE: 21 s to reward
+571.335: STEP solar arc
+571.670: WAIT ZONE: 20 s to reward
+572.670: WAIT ZONE: 19 s to reward
+573.675: WAIT ZONE: 18 s to reward
+574.672: WAIT ZONE: 17 s to reward
+575.707: WAIT ZONE: 16 s to reward
+576.709: WAIT ZONE: 15 s to reward
+577.709: WAIT ZONE: 14 s to reward
+578.743: WAIT ZONE: 13 s to reward
+579.776: WAIT ZONE: 12 s to reward
+580.778: WAIT ZONE: 11 s to reward
+581.812: WAIT ZONE: 10 s to reward
+582.847: WAIT ZONE: 9 s to reward
+583.849: WAIT ZONE: 8 s to reward
+584.849: WAIT ZONE: 7 s to reward
+585.884: WAIT ZONE: 6 s to reward
+586.917: WAIT ZONE: 5 s to reward
+587.919: WAIT ZONE: 4 s to reward
+588.953: WAIT ZONE: 3 s to reward
+589.957: WAIT ZONE: 2 s to reward
+590.988: WAIT ZONE: 1 s to reward
+591.030: REWARD: 2 pellets in WZ 4.
+597.062: STEP solar arc
+600.301: Exit Zone 4.
+600.301: Enter Zone 8.
+600.998: Exit Zone 8.
+600.998: Enter Zone 9.
+601.464: OFFER PRESENTED: 35 s at OZ 1
+601.464: Exit Zone 9.
+601.464: Enter Zone 5.
+602.467: OFFER ZONE: 35 s to reward
+603.500: OFFER ZONE: 35 s to reward
+603.544: SKIP out of OZ 1
+603.544: Exit Zone 5.
+603.544: Enter Zone 9.
+604.270: OFFER PRESENTED: 3 s at OZ 2
+604.270: Exit Zone 9.
+604.270: Enter Zone 6.
+605.270: OFFER ZONE: 3 s to reward
+605.405: ACCEPT: 3 s to reward in WZ 2
+605.405: Exit Zone 6.
+605.405: Enter Zone 2.
+606.437: WAIT ZONE: 3 s to reward
+607.438: WAIT ZONE: 2 s to reward
+608.439: WAIT ZONE: 1 s to reward
+608.485: REWARD: 2 pellets in WZ 2.
+618.650: Exit Zone 2.
+618.650: Enter Zone 6.
+619.418: Exit Zone 6.
+619.418: Enter Zone 9.
+619.985: OFFER PRESENTED: 31 s at OZ 3
+619.985: Exit Zone 9.
+619.985: Enter Zone 7.
+621.019: OFFER ZONE: 31 s to reward
+621.287: ACCEPT: 31 s to reward in WZ 3
+621.287: Exit Zone 7.
+621.287: Enter Zone 3.
+622.287: WAIT ZONE: 31 s to reward
+622.786: STEP solar arc
+623.321: WAIT ZONE: 30 s to reward
+624.323: WAIT ZONE: 29 s to reward
+625.325: WAIT ZONE: 28 s to reward
+626.325: WAIT ZONE: 27 s to reward
+627.358: WAIT ZONE: 26 s to reward
+628.359: WAIT ZONE: 25 s to reward
+629.360: WAIT ZONE: 24 s to reward
+630.362: WAIT ZONE: 23 s to reward
+631.363: WAIT ZONE: 22 s to reward
+632.395: WAIT ZONE: 21 s to reward
+633.397: WAIT ZONE: 20 s to reward
+634.397: WAIT ZONE: 19 s to reward
+635.401: WAIT ZONE: 18 s to reward
+636.435: WAIT ZONE: 17 s to reward
+637.437: WAIT ZONE: 16 s to reward
+638.436: WAIT ZONE: 15 s to reward
+639.469: WAIT ZONE: 14 s to reward
+640.473: WAIT ZONE: 13 s to reward
+641.471: WAIT ZONE: 12 s to reward
+642.473: WAIT ZONE: 11 s to reward
+643.477: WAIT ZONE: 10 s to reward
+644.476: WAIT ZONE: 9 s to reward
+645.476: WAIT ZONE: 8 s to reward
+646.509: WAIT ZONE: 7 s to reward
+647.511: WAIT ZONE: 6 s to reward
+648.515: STEP solar arc
+648.515: WAIT ZONE: 5 s to reward
+649.546: WAIT ZONE: 4 s to reward
+650.549: WAIT ZONE: 3 s to reward
+651.549: WAIT ZONE: 2 s to reward
+652.582: WAIT ZONE: 1 s to reward
+652.627: REWARD: 3 pellets in WZ 3.
+665.731: Exit Zone 3.
+665.731: Enter Zone 7.
+666.664: Exit Zone 7.
+666.664: Enter Zone 9.
+667.465: OFFER PRESENTED: 26 s at OZ 4
+667.465: Exit Zone 9.
+667.465: Enter Zone 8.
+668.470: OFFER ZONE: 26 s to reward
+669.403: SKIP out of OZ 4
+669.403: Exit Zone 8.
+669.403: Enter Zone 9.
+669.569: Exit Zone 9.
+669.569: Enter Zone 8.
+669.867: Exit Zone 8.
+669.867: Enter Zone 9.
+670.467: OFFER PRESENTED: 1 s at OZ 1
+670.467: Exit Zone 9.
+670.467: Enter Zone 5.
+671.502: OFFER ZONE: 1 s to reward
+671.769: ACCEPT: 1 s to reward in WZ 1
+671.769: Exit Zone 5.
+671.769: Enter Zone 1.
+672.805: WAIT ZONE: 1 s to reward
+672.848: REWARD: 1 pellets in WZ 1.
+674.237: STEP solar arc
+680.978: Exit Zone 1.
+680.978: Enter Zone 5.
+681.712: Exit Zone 5.
+681.712: Enter Zone 9.
+682.448: OFFER PRESENTED: 40 s at OZ 2
+682.448: Exit Zone 9.
+682.448: Enter Zone 6.
+683.480: OFFER ZONE: 40 s to reward
+684.517: OFFER ZONE: 40 s to reward
+684.917: SKIP out of OZ 2
+684.917: Exit Zone 6.
+684.917: Enter Zone 9.
+685.483: OFFER PRESENTED: 33 s at OZ 3
+685.483: Exit Zone 9.
+685.483: Enter Zone 7.
+686.485: OFFER ZONE: 33 s to reward
+687.153: SKIP out of OZ 3
+687.153: Exit Zone 7.
+687.153: Enter Zone 9.
+687.818: OFFER PRESENTED: 9 s at OZ 4
+687.818: Exit Zone 9.
+687.818: Enter Zone 8.
+688.788: ACCEPT: 9 s to reward in WZ 4
+688.788: Exit Zone 8.
+688.788: Enter Zone 4.
+689.790: WAIT ZONE: 9 s to reward
+690.789: WAIT ZONE: 8 s to reward
+691.788: WAIT ZONE: 7 s to reward
+692.824: WAIT ZONE: 6 s to reward
+693.825: WAIT ZONE: 5 s to reward
+694.859: WAIT ZONE: 4 s to reward
+695.862: WAIT ZONE: 3 s to reward
+696.863: WAIT ZONE: 2 s to reward
+697.896: WAIT ZONE: 1 s to reward
+697.938: REWARD: 2 pellets in WZ 4.
+699.963: STEP solar arc
+706.771: Exit Zone 4.
+706.771: Enter Zone 8.
+707.605: Exit Zone 8.
+707.605: Enter Zone 9.
+708.039: OFFER PRESENTED: 8 s at OZ 1
+708.039: Exit Zone 9.
+708.039: Enter Zone 5.
+709.039: OFFER ZONE: 8 s to reward
+709.907: ACCEPT: 8 s to reward in WZ 1
+709.907: Exit Zone 5.
+709.907: Enter Zone 1.
+710.944: WAIT ZONE: 8 s to reward
+711.946: WAIT ZONE: 7 s to reward
+712.977: WAIT ZONE: 6 s to reward
+714.013: WAIT ZONE: 5 s to reward
+715.014: WAIT ZONE: 4 s to reward
+716.015: WAIT ZONE: 3 s to reward
+717.016: WAIT ZONE: 2 s to reward
+718.048: WAIT ZONE: 1 s to reward
+718.092: REWARD: 1 pellets in WZ 1.
+725.690: STEP solar arc
+726.859: Exit Zone 1.
+726.859: Enter Zone 5.
+727.593: Exit Zone 5.
+727.593: Enter Zone 9.
+728.225: OFFER PRESENTED: 33 s at OZ 2
+728.225: Exit Zone 9.
+728.225: Enter Zone 6.
+729.228: OFFER ZONE: 33 s to reward
+730.263: OFFER ZONE: 33 s to reward
+730.766: SKIP out of OZ 2
+730.766: Exit Zone 6.
+730.766: Enter Zone 9.
+731.261: OFFER PRESENTED: 25 s at OZ 3
+731.261: Exit Zone 9.
+731.261: Enter Zone 7.
+732.263: OFFER ZONE: 25 s to reward
+732.632: ACCEPT: 25 s to reward in WZ 3
+732.632: Exit Zone 7.
+732.632: Enter Zone 3.
+733.664: WAIT ZONE: 25 s to reward
+734.699: WAIT ZONE: 24 s to reward
+735.733: WAIT ZONE: 23 s to reward
+736.736: WAIT ZONE: 22 s to reward
+737.738: WAIT ZONE: 21 s to reward
+738.770: WAIT ZONE: 20 s to reward
+739.771: WAIT ZONE: 19 s to reward
+740.772: WAIT ZONE: 18 s to reward
+741.806: WAIT ZONE: 17 s to reward
+742.840: WAIT ZONE: 16 s to reward
+743.841: WAIT ZONE: 15 s to reward
+744.844: WAIT ZONE: 14 s to reward
+745.845: WAIT ZONE: 13 s to reward
+746.878: WAIT ZONE: 12 s to reward
+747.878: WAIT ZONE: 11 s to reward
+748.882: WAIT ZONE: 10 s to reward
+749.915: WAIT ZONE: 9 s to reward
+750.948: WAIT ZONE: 8 s to reward
+751.416: STEP solar arc
+751.983: WAIT ZONE: 7 s to reward
+752.983: WAIT ZONE: 6 s to reward
+754.019: WAIT ZONE: 5 s to reward
+755.020: WAIT ZONE: 4 s to reward
+756.054: WAIT ZONE: 3 s to reward
+757.087: WAIT ZONE: 2 s to reward
+758.090: WAIT ZONE: 1 s to reward
+758.131: REWARD: 3 pellets in WZ 3.
+770.803: Exit Zone 3.
+770.803: Enter Zone 7.
+771.704: Exit Zone 7.
+771.704: Enter Zone 9.
+772.406: OFFER PRESENTED: 39 s at OZ 4
+772.406: Exit Zone 9.
+772.406: Enter Zone 8.
+773.404: OFFER ZONE: 39 s to reward
+773.972: SKIP out of OZ 4
+773.972: Exit Zone 8.
+773.972: Enter Zone 9.
+774.473: OFFER PRESENTED: 17 s at OZ 1
+774.473: Exit Zone 9.
+774.473: Enter Zone 5.
+775.476: OFFER ZONE: 17 s to reward
+776.075: SKIP out of OZ 1
+776.075: Exit Zone 5.
+776.075: Enter Zone 9.
+776.708: OFFER PRESENTED: 1 s at OZ 2
+776.708: Exit Zone 9.
+776.708: Enter Zone 6.
+777.143: STEP solar arc
+777.710: OFFER ZONE: 1 s to reward
+778.109: ACCEPT: 1 s to reward in WZ 2
+778.109: Exit Zone 6.
+778.109: Enter Zone 2.
+779.110: WAIT ZONE: 1 s to reward
+779.153: REWARD: 2 pellets in WZ 2.
+793.291: Exit Zone 2.
+793.291: Enter Zone 6.
+794.127: Exit Zone 6.
+794.127: Enter Zone 9.
+794.791: OFFER PRESENTED: 27 s at OZ 3
+794.791: Exit Zone 9.
+794.791: Enter Zone 7.
+795.826: OFFER ZONE: 27 s to reward
+796.863: OFFER ZONE: 27 s to reward
+797.895: OFFER ZONE: 27 s to reward
+798.397: SKIP out of OZ 3
+798.397: Exit Zone 7.
+798.397: Enter Zone 9.
+798.999: OFFER PRESENTED: 20 s at OZ 4
+798.999: Exit Zone 9.
+798.999: Enter Zone 8.
+799.999: OFFER ZONE: 20 s to reward
+801.034: OFFER ZONE: 20 s to reward
+802.068: OFFER ZONE: 20 s to reward
+802.136: SKIP out of OZ 4
+802.136: Exit Zone 8.
+802.136: Enter Zone 9.
+802.633: OFFER PRESENTED: 21 s at OZ 1
+802.633: Exit Zone 9.
+802.633: Enter Zone 5.
+802.866: STEP solar arc
+803.636: OFFER ZONE: 21 s to reward
+804.670: OFFER ZONE: 21 s to reward
+805.703: OFFER ZONE: 21 s to reward
+806.437: SKIP out of OZ 1
+806.437: Exit Zone 5.
+806.437: Enter Zone 9.
+807.106: OFFER PRESENTED: 10 s at OZ 2
+807.106: Exit Zone 9.
+807.106: Enter Zone 6.
+808.108: OFFER ZONE: 10 s to reward
+808.474: ACCEPT: 10 s to reward in WZ 2
+808.474: Exit Zone 6.
+808.474: Enter Zone 2.
+809.475: WAIT ZONE: 10 s to reward
+810.509: WAIT ZONE: 9 s to reward
+811.510: WAIT ZONE: 8 s to reward
+812.544: WAIT ZONE: 7 s to reward
+813.545: WAIT ZONE: 6 s to reward
+814.581: WAIT ZONE: 5 s to reward
+815.614: WAIT ZONE: 4 s to reward
+816.617: WAIT ZONE: 3 s to reward
+817.617: WAIT ZONE: 2 s to reward
+818.616: WAIT ZONE: 1 s to reward
+818.660: REWARD: 2 pellets in WZ 2.
+828.593: STEP solar arc
+832.632: Exit Zone 2.
+832.632: Enter Zone 6.
+833.399: Exit Zone 6.
+833.399: Enter Zone 9.
+833.930: OFFER PRESENTED: 14 s at OZ 3
+833.930: Exit Zone 9.
+833.930: Enter Zone 7.
+834.932: OFFER ZONE: 14 s to reward
+835.234: ACCEPT: 14 s to reward in WZ 3
+835.234: Exit Zone 7.
+835.234: Enter Zone 3.
+836.234: WAIT ZONE: 14 s to reward
+837.236: WAIT ZONE: 13 s to reward
+838.236: WAIT ZONE: 12 s to reward
+839.237: WAIT ZONE: 11 s to reward
+840.238: WAIT ZONE: 10 s to reward
+841.240: WAIT ZONE: 9 s to reward
+842.272: WAIT ZONE: 8 s to reward
+843.276: WAIT ZONE: 7 s to reward
+844.276: WAIT ZONE: 6 s to reward
+845.278: WAIT ZONE: 5 s to reward
+846.309: WAIT ZONE: 4 s to reward
+847.314: WAIT ZONE: 3 s to reward
+848.347: WAIT ZONE: 2 s to reward
+849.349: WAIT ZONE: 1 s to reward
+849.391: REWARD: 3 pellets in WZ 3.
+854.318: STEP solar arc
+866.700: Exit Zone 3.
+866.700: Enter Zone 7.
+867.565: Exit Zone 7.
+867.565: Enter Zone 9.
+868.267: OFFER PRESENTED: 25 s at OZ 4
+868.267: Exit Zone 9.
+868.267: Enter Zone 8.
+869.267: OFFER ZONE: 25 s to reward
+869.703: ACCEPT: 25 s to reward in WZ 4
+869.703: Exit Zone 8.
+869.703: Enter Zone 4.
+870.703: WAIT ZONE: 25 s to reward
+871.705: WAIT ZONE: 24 s to reward
+872.704: WAIT ZONE: 23 s to reward
+873.705: WAIT ZONE: 22 s to reward
+874.740: WAIT ZONE: 21 s to reward
+875.741: WAIT ZONE: 20 s to reward
+876.740: WAIT ZONE: 19 s to reward
+877.775: WAIT ZONE: 18 s to reward
+878.777: WAIT ZONE: 17 s to reward
+879.779: WAIT ZONE: 16 s to reward
+880.044: STEP solar arc
+880.812: WAIT ZONE: 15 s to reward
+881.814: WAIT ZONE: 14 s to reward
+882.847: WAIT ZONE: 13 s to reward
+883.881: WAIT ZONE: 12 s to reward
+884.916: WAIT ZONE: 11 s to reward
+885.918: WAIT ZONE: 10 s to reward
+886.920: WAIT ZONE: 9 s to reward
+887.921: WAIT ZONE: 8 s to reward
+888.920: WAIT ZONE: 7 s to reward
+889.956: WAIT ZONE: 6 s to reward
+890.955: WAIT ZONE: 5 s to reward
+891.990: WAIT ZONE: 4 s to reward
+893.023: WAIT ZONE: 3 s to reward
+894.025: WAIT ZONE: 2 s to reward
+895.026: WAIT ZONE: 1 s to reward
+895.071: REWARD: 2 pellets in WZ 4.
+905.771: STEP solar arc
+909.207: Exit Zone 4.
+909.207: Enter Zone 8.
+909.842: Exit Zone 8.
+909.842: Enter Zone 9.
+910.277: OFFER PRESENTED: 13 s at OZ 1
+910.277: Exit Zone 9.
+910.277: Enter Zone 5.
+911.277: OFFER ZONE: 13 s to reward
+912.311: OFFER ZONE: 13 s to reward
+912.678: SKIP out of OZ 1
+912.678: Exit Zone 5.
+912.678: Enter Zone 9.
+913.414: OFFER PRESENTED: 7 s at OZ 2
+913.414: Exit Zone 9.
+913.414: Enter Zone 6.
+914.412: OFFER ZONE: 7 s to reward
+914.813: ACCEPT: 7 s to reward in WZ 2
+914.813: Exit Zone 6.
+914.813: Enter Zone 2.
+915.846: WAIT ZONE: 7 s to reward
+916.849: WAIT ZONE: 6 s to reward
+917.881: WAIT ZONE: 5 s to reward
+918.887: WAIT ZONE: 4 s to reward
+919.918: WAIT ZONE: 3 s to reward
+920.921: WAIT ZONE: 2 s to reward
+921.920: WAIT ZONE: 1 s to reward
+921.962: REWARD: 2 pellets in WZ 2.
+928.795: Exit Zone 2.
+928.795: Enter Zone 6.
+929.597: Exit Zone 6.
+929.597: Enter Zone 9.
+930.161: OFFER PRESENTED: 11 s at OZ 3
+930.161: Exit Zone 9.
+930.161: Enter Zone 7.
+931.195: OFFER ZONE: 11 s to reward
+931.463: ACCEPT: 11 s to reward in WZ 3
+931.463: Exit Zone 7.
+931.463: Enter Zone 3.
+931.498: STEP solar arc
+932.463: WAIT ZONE: 11 s to reward
+933.465: WAIT ZONE: 10 s to reward
+934.468: WAIT ZONE: 9 s to reward
+935.466: WAIT ZONE: 8 s to reward
+936.469: WAIT ZONE: 7 s to reward
+937.468: WAIT ZONE: 6 s to reward
+938.471: WAIT ZONE: 5 s to reward
+939.469: WAIT ZONE: 4 s to reward
+940.506: WAIT ZONE: 3 s to reward
+941.507: WAIT ZONE: 2 s to reward
+942.509: WAIT ZONE: 1 s to reward
+942.553: REWARD: 3 pellets in WZ 3.
+957.223: STEP solar arc
+957.721: Exit Zone 3.
+957.721: Enter Zone 7.
+959.259: Exit Zone 7.
+959.259: Enter Zone 9.
+960.092: OFFER PRESENTED: 11 s at OZ 4
+960.092: Exit Zone 9.
+960.092: Enter Zone 8.
+961.094: OFFER ZONE: 11 s to reward
+962.129: OFFER ZONE: 11 s to reward
+962.926: SKIP out of OZ 4
+962.926: Exit Zone 8.
+962.926: Enter Zone 9.
+963.698: OFFER PRESENTED: 36 s at OZ 1
+963.698: Exit Zone 9.
+963.698: Enter Zone 5.
+964.730: OFFER ZONE: 36 s to reward
+965.262: SKIP out of OZ 1
+965.262: Exit Zone 5.
+965.262: Enter Zone 9.
+965.865: OFFER PRESENTED: 39 s at OZ 2
+965.865: Exit Zone 9.
+965.865: Enter Zone 6.
+966.900: OFFER ZONE: 39 s to reward
+967.433: SKIP out of OZ 2
+967.433: Exit Zone 6.
+967.433: Enter Zone 9.
+968.065: OFFER PRESENTED: 26 s at OZ 3
+968.065: Exit Zone 9.
+968.065: Enter Zone 7.
+969.066: OFFER ZONE: 26 s to reward
+969.670: SKIP out of OZ 3
+969.670: Exit Zone 7.
+969.670: Enter Zone 9.
+970.336: OFFER PRESENTED: 22 s at OZ 4
+970.336: Exit Zone 9.
+970.336: Enter Zone 8.
+971.337: OFFER ZONE: 22 s to reward
+971.470: ACCEPT: 22 s to reward in WZ 4
+971.470: Exit Zone 8.
+971.470: Enter Zone 4.
+972.504: WAIT ZONE: 22 s to reward
+973.506: WAIT ZONE: 21 s to reward
+974.505: WAIT ZONE: 20 s to reward
+975.508: WAIT ZONE: 19 s to reward
+976.542: WAIT ZONE: 18 s to reward
+977.576: WAIT ZONE: 17 s to reward
+978.577: WAIT ZONE: 16 s to reward
+979.576: WAIT ZONE: 15 s to reward
+980.612: WAIT ZONE: 14 s to reward
+981.645: WAIT ZONE: 13 s to reward
+982.680: WAIT ZONE: 12 s to reward
+982.950: STEP solar arc
+983.681: WAIT ZONE: 11 s to reward
+984.715: WAIT ZONE: 10 s to reward
+985.750: WAIT ZONE: 9 s to reward
+986.750: WAIT ZONE: 8 s to reward
+987.755: WAIT ZONE: 7 s to reward
+988.786: WAIT ZONE: 6 s to reward
+989.820: WAIT ZONE: 5 s to reward
+990.824: WAIT ZONE: 4 s to reward
+991.824: WAIT ZONE: 3 s to reward
+992.827: WAIT ZONE: 2 s to reward
+993.826: WAIT ZONE: 1 s to reward
+993.869: REWARD: 2 pellets in WZ 4.
+999.699: Exit Zone 4.
+999.699: Enter Zone 8.
+1000.500: Exit Zone 8.
+1000.500: Enter Zone 9.
+1001.068: OFFER PRESENTED: 28 s at OZ 1
+1001.068: Exit Zone 9.
+1001.068: Enter Zone 5.
+1002.100: OFFER ZONE: 28 s to reward
+1002.535: SKIP out of OZ 1
+1002.535: Exit Zone 5.
+1002.535: Enter Zone 9.
+1003.102: OFFER PRESENTED: 23 s at OZ 2
+1003.102: Exit Zone 9.
+1003.102: Enter Zone 6.
+1004.103: OFFER ZONE: 23 s to reward
+1005.072: ACCEPT: 23 s to reward in WZ 2
+1005.072: Exit Zone 6.
+1005.072: Enter Zone 2.
+1006.070: WAIT ZONE: 23 s to reward
+1007.072: WAIT ZONE: 22 s to reward
+1008.074: WAIT ZONE: 21 s to reward
+1008.675: STEP solar arc
+1009.074: WAIT ZONE: 20 s to reward
+1010.109: WAIT ZONE: 19 s to reward
+1011.141: WAIT ZONE: 18 s to reward
+1012.144: WAIT ZONE: 17 s to reward
+1013.144: WAIT ZONE: 16 s to reward
+1014.145: WAIT ZONE: 15 s to reward
+1015.179: WAIT ZONE: 14 s to reward
+1016.180: WAIT ZONE: 13 s to reward
+1017.183: WAIT ZONE: 12 s to reward
+1018.215: WAIT ZONE: 11 s to reward
+1019.218: WAIT ZONE: 10 s to reward
+1020.253: WAIT ZONE: 9 s to reward
+1021.285: WAIT ZONE: 8 s to reward
+1022.319: WAIT ZONE: 7 s to reward
+1023.322: WAIT ZONE: 6 s to reward
+1024.324: WAIT ZONE: 5 s to reward
+1025.323: WAIT ZONE: 4 s to reward
+1026.325: WAIT ZONE: 3 s to reward
+1027.324: WAIT ZONE: 2 s to reward
+1028.325: WAIT ZONE: 1 s to reward
+1028.370: REWARD: 2 pellets in WZ 2.
+1034.399: STEP solar arc
+1034.865: Exit Zone 2.
+1034.865: Enter Zone 6.
+1035.633: Exit Zone 6.
+1035.633: Enter Zone 9.
+1036.137: OFFER PRESENTED: 32 s at OZ 3
+1036.137: Exit Zone 9.
+1036.137: Enter Zone 7.
+1037.168: OFFER ZONE: 32 s to reward
+1037.803: SKIP out of OZ 3
+1037.803: Exit Zone 7.
+1037.803: Enter Zone 9.
+1038.440: OFFER PRESENTED: 31 s at OZ 4
+1038.440: Exit Zone 9.
+1038.440: Enter Zone 8.
+1039.439: OFFER ZONE: 31 s to reward
+1040.474: OFFER ZONE: 31 s to reward
+1040.516: SKIP out of OZ 4
+1040.516: Exit Zone 8.
+1040.516: Enter Zone 9.
+1041.107: OFFER PRESENTED: 39 s at OZ 1
+1041.107: Exit Zone 9.
+1041.107: Enter Zone 5.
+1042.139: OFFER ZONE: 39 s to reward
+1043.176: OFFER ZONE: 39 s to reward
+1043.475: SKIP out of OZ 1
+1043.475: Exit Zone 5.
+1043.475: Enter Zone 9.
+1044.144: OFFER PRESENTED: 26 s at OZ 2
+1044.144: Exit Zone 9.
+1044.144: Enter Zone 6.
+1045.177: OFFER ZONE: 26 s to reward
+1046.214: OFFER ZONE: 26 s to reward
+1046.777: SKIP out of OZ 2
+1046.777: Exit Zone 6.
+1046.777: Enter Zone 9.
+1047.280: OFFER PRESENTED: 40 s at OZ 3
+1047.280: Exit Zone 9.
+1047.280: Enter Zone 7.
+1048.312: OFFER ZONE: 40 s to reward
+1049.347: OFFER ZONE: 40 s to reward
+1049.680: SKIP out of OZ 3
+1049.680: Exit Zone 7.
+1049.680: Enter Zone 9.
+1050.984: OFFER PRESENTED: 34 s at OZ 4
+1050.984: Exit Zone 9.
+1050.984: Enter Zone 8.
+1051.983: OFFER ZONE: 34 s to reward
+1053.019: OFFER ZONE: 34 s to reward
+1054.052: OFFER ZONE: 34 s to reward
+1055.086: OFFER ZONE: 34 s to reward
+1056.124: OFFER ZONE: 34 s to reward
+1057.154: OFFER ZONE: 34 s to reward
+1057.489: SKIP out of OZ 4
+1057.489: Exit Zone 8.
+1057.489: Enter Zone 9.
+1059.326: OFFER PRESENTED: 26 s at OZ 1
+1059.326: Exit Zone 9.
+1059.326: Enter Zone 5.
+1060.124: STEP solar arc
+1060.328: OFFER ZONE: 26 s to reward
+1060.428: ACCEPT: 26 s to reward in WZ 1
+1060.428: Exit Zone 5.
+1060.428: Enter Zone 1.
+1061.459: WAIT ZONE: 26 s to reward
+1062.462: WAIT ZONE: 25 s to reward
+1063.463: WAIT ZONE: 24 s to reward
+1064.497: WAIT ZONE: 23 s to reward
+1065.500: WAIT ZONE: 22 s to reward
+1066.530: WAIT ZONE: 21 s to reward
+1067.533: WAIT ZONE: 20 s to reward
+1068.536: WAIT ZONE: 19 s to reward
+1069.536: WAIT ZONE: 18 s to reward
+1070.536: WAIT ZONE: 17 s to reward
+1071.539: WAIT ZONE: 16 s to reward
+1072.541: WAIT ZONE: 15 s to reward
+1073.571: WAIT ZONE: 14 s to reward
+1074.575: WAIT ZONE: 13 s to reward
+1075.574: WAIT ZONE: 12 s to reward
+1076.343: QUIT: 11 s to reward
+1076.343: Exit Zone 1.
+1076.343: Enter Zone 5.
+1076.974: Exit Zone 5.
+1076.974: Enter Zone 9.
+1077.476: OFFER PRESENTED: 18 s at OZ 2
+1077.476: Exit Zone 9.
+1077.476: Enter Zone 6.
+1078.478: OFFER ZONE: 18 s to reward
+1079.513: OFFER ZONE: 18 s to reward
+1080.546: OFFER ZONE: 18 s to reward
+1081.580: OFFER ZONE: 18 s to reward
+1082.614: OFFER ZONE: 18 s to reward
+1083.648: OFFER ZONE: 18 s to reward
+1084.515: ACCEPT: 18 s to reward in WZ 2
+1084.515: Exit Zone 6.
+1084.515: Enter Zone 2.
+1085.517: WAIT ZONE: 18 s to reward
+1085.852: STEP solar arc
+1086.521: WAIT ZONE: 17 s to reward
+1087.552: WAIT ZONE: 16 s to reward
+1088.556: WAIT ZONE: 15 s to reward
+1089.586: WAIT ZONE: 14 s to reward
+1090.590: WAIT ZONE: 13 s to reward
+1091.622: WAIT ZONE: 12 s to reward
+1092.657: WAIT ZONE: 11 s to reward
+1093.660: WAIT ZONE: 10 s to reward
+1094.693: WAIT ZONE: 9 s to reward
+1095.694: WAIT ZONE: 8 s to reward
+1096.729: WAIT ZONE: 7 s to reward
+1097.761: WAIT ZONE: 6 s to reward
+1098.765: WAIT ZONE: 5 s to reward
+1099.767: WAIT ZONE: 4 s to reward
+1100.769: WAIT ZONE: 3 s to reward
+1101.802: WAIT ZONE: 2 s to reward
+1102.803: WAIT ZONE: 1 s to reward
+1102.846: REWARD: 2 pellets in WZ 2.
+1111.578: STEP solar arc
+1112.512: Exit Zone 2.
+1112.512: Enter Zone 6.
+1115.048: Exit Zone 6.
+1115.048: Enter Zone 9.
+1115.548: OFFER PRESENTED: 34 s at OZ 3
+1115.548: Exit Zone 9.
+1115.548: Enter Zone 7.
+1116.550: ACCEPT: 34 s to reward in WZ 3
+1116.550: Exit Zone 7.
+1116.550: Enter Zone 3.
+1117.550: WAIT ZONE: 34 s to reward
+1118.550: WAIT ZONE: 33 s to reward
+1119.584: WAIT ZONE: 32 s to reward
+1120.589: WAIT ZONE: 31 s to reward
+1121.586: WAIT ZONE: 30 s to reward
+1122.590: WAIT ZONE: 29 s to reward
+1123.589: WAIT ZONE: 28 s to reward
+1124.623: WAIT ZONE: 27 s to reward
+1125.625: WAIT ZONE: 26 s to reward
+1126.624: WAIT ZONE: 25 s to reward
+1127.659: WAIT ZONE: 24 s to reward
+1128.661: WAIT ZONE: 23 s to reward
+1129.695: WAIT ZONE: 22 s to reward
+1130.697: WAIT ZONE: 21 s to reward
+1131.699: WAIT ZONE: 20 s to reward
+1132.697: WAIT ZONE: 19 s to reward
+1133.733: WAIT ZONE: 18 s to reward
+1134.735: WAIT ZONE: 17 s to reward
+1135.769: WAIT ZONE: 16 s to reward
+1136.770: WAIT ZONE: 15 s to reward
+1137.302: STEP solar arc
+1137.769: WAIT ZONE: 14 s to reward
+1138.804: WAIT ZONE: 13 s to reward
+1139.837: WAIT ZONE: 12 s to reward
+1140.842: WAIT ZONE: 11 s to reward
+1141.841: WAIT ZONE: 10 s to reward
+1142.876: WAIT ZONE: 9 s to reward
+1143.875: WAIT ZONE: 8 s to reward
+1144.910: WAIT ZONE: 7 s to reward
+1145.944: WAIT ZONE: 6 s to reward
+1146.978: WAIT ZONE: 5 s to reward
+1147.978: WAIT ZONE: 4 s to reward
+1149.013: WAIT ZONE: 3 s to reward
+1150.015: WAIT ZONE: 2 s to reward
+1151.050: WAIT ZONE: 1 s to reward
+1151.090: REWARD: 3 pellets in WZ 3.
+1163.027: STEP solar arc
+1170.470: Exit Zone 3.
+1170.470: Enter Zone 7.
+1171.372: Exit Zone 7.
+1171.372: Enter Zone 9.
+1172.103: OFFER PRESENTED: 29 s at OZ 4
+1172.103: Exit Zone 9.
+1172.103: Enter Zone 8.
+1173.137: OFFER ZONE: 29 s to reward
+1173.907: SKIP out of OZ 4
+1173.907: Exit Zone 8.
+1173.907: Enter Zone 9.
+1174.741: OFFER PRESENTED: 9 s at OZ 1
+1174.741: Exit Zone 9.
+1174.741: Enter Zone 5.
+1175.774: OFFER ZONE: 9 s to reward
+1176.041: ACCEPT: 9 s to reward in WZ 1
+1176.041: Exit Zone 5.
+1176.041: Enter Zone 1.
+1177.045: WAIT ZONE: 9 s to reward
+1178.043: WAIT ZONE: 8 s to reward
+1179.043: WAIT ZONE: 7 s to reward
+1180.046: WAIT ZONE: 6 s to reward
+1181.079: WAIT ZONE: 5 s to reward
+1182.114: WAIT ZONE: 4 s to reward
+1183.148: WAIT ZONE: 3 s to reward
+1184.150: WAIT ZONE: 2 s to reward
+1185.150: WAIT ZONE: 1 s to reward
+1185.195: REWARD: 1 pellets in WZ 1.
+1188.752: STEP solar arc
+1197.462: Exit Zone 1.
+1197.462: Enter Zone 5.
+1198.162: Exit Zone 5.
+1198.162: Enter Zone 9.
+1198.798: OFFER PRESENTED: 24 s at OZ 2
+1198.798: Exit Zone 9.
+1198.798: Enter Zone 6.
+1199.797: OFFER ZONE: 24 s to reward
+1200.302: SKIP out of OZ 2
+1200.302: Exit Zone 6.
+1200.302: Enter Zone 9.
+1200.833: OFFER PRESENTED: 4 s at OZ 3
+1200.833: Exit Zone 9.
+1200.833: Enter Zone 7.
+1201.835: OFFER ZONE: 4 s to reward
+1202.137: ACCEPT: 4 s to reward in WZ 3
+1202.137: Exit Zone 7.
+1202.137: Enter Zone 3.
+1203.136: WAIT ZONE: 4 s to reward
+1204.135: WAIT ZONE: 3 s to reward
+1205.138: WAIT ZONE: 2 s to reward
+1206.172: WAIT ZONE: 1 s to reward
+1206.214: REWARD: 3 pellets in WZ 3.
+1214.480: STEP solar arc
+1221.719: Exit Zone 3.
+1221.719: Enter Zone 7.
+1223.022: Exit Zone 7.
+1223.022: Enter Zone 9.
+1223.921: OFFER PRESENTED: 13 s at OZ 4
+1223.921: Exit Zone 9.
+1223.921: Enter Zone 8.
+1224.923: OFFER ZONE: 13 s to reward
+1225.293: ACCEPT: 13 s to reward in WZ 4
+1225.293: Exit Zone 8.
+1225.293: Enter Zone 4.
+1226.291: WAIT ZONE: 13 s to reward
+1227.294: WAIT ZONE: 12 s to reward
+1228.326: WAIT ZONE: 11 s to reward
+1229.360: WAIT ZONE: 10 s to reward
+1230.364: WAIT ZONE: 9 s to reward
+1231.364: WAIT ZONE: 8 s to reward
+1232.364: WAIT ZONE: 7 s to reward
+1233.397: WAIT ZONE: 6 s to reward
+1234.399: WAIT ZONE: 5 s to reward
+1235.433: WAIT ZONE: 4 s to reward
+1236.470: WAIT ZONE: 3 s to reward
+1237.501: WAIT ZONE: 2 s to reward
+1238.506: WAIT ZONE: 1 s to reward
+1238.547: REWARD: 2 pellets in WZ 4.
+1240.204: STEP solar arc
+1250.251: Exit Zone 4.
+1250.251: Enter Zone 8.
+1251.954: Exit Zone 8.
+1251.954: Enter Zone 9.
+1252.619: OFFER PRESENTED: 2 s at OZ 1
+1252.619: Exit Zone 9.
+1252.619: Enter Zone 5.
+1253.617: OFFER ZONE: 2 s to reward
+1253.919: ACCEPT: 2 s to reward in WZ 1
+1253.919: Exit Zone 5.
+1253.919: Enter Zone 1.
+1254.922: WAIT ZONE: 2 s to reward
+1255.955: WAIT ZONE: 1 s to reward
+1255.995: REWARD: 1 pellets in WZ 1.
+1261.827: Exit Zone 1.
+1261.827: Enter Zone 5.
+1262.893: Exit Zone 5.
+1262.893: Enter Zone 9.
+1263.564: OFFER PRESENTED: 25 s at OZ 2
+1263.564: Exit Zone 9.
+1263.564: Enter Zone 6.
+1264.564: OFFER ZONE: 25 s to reward
+1265.532: SKIP out of OZ 2
+1265.532: Exit Zone 6.
+1265.532: Enter Zone 9.
+1265.930: STEP solar arc
+1266.164: OFFER PRESENTED: 22 s at OZ 3
+1266.164: Exit Zone 9.
+1266.164: Enter Zone 7.
+1267.164: OFFER ZONE: 22 s to reward
+1267.601: ACCEPT: 22 s to reward in WZ 3
+1267.601: Exit Zone 7.
+1267.601: Enter Zone 3.
+1268.602: WAIT ZONE: 22 s to reward
+1269.602: WAIT ZONE: 21 s to reward
+1270.601: WAIT ZONE: 20 s to reward
+1271.636: WAIT ZONE: 19 s to reward
+1272.670: WAIT ZONE: 18 s to reward
+1273.674: WAIT ZONE: 17 s to reward
+1274.676: WAIT ZONE: 16 s to reward
+1275.673: WAIT ZONE: 15 s to reward
+1276.709: WAIT ZONE: 14 s to reward
+1277.711: WAIT ZONE: 13 s to reward
+1278.743: WAIT ZONE: 12 s to reward
+1279.746: WAIT ZONE: 11 s to reward
+1280.780: WAIT ZONE: 10 s to reward
+1281.813: WAIT ZONE: 9 s to reward
+1282.815: WAIT ZONE: 8 s to reward
+1283.848: WAIT ZONE: 7 s to reward
+1284.854: WAIT ZONE: 6 s to reward
+1285.851: WAIT ZONE: 5 s to reward
+1286.886: WAIT ZONE: 4 s to reward
+1287.889: WAIT ZONE: 3 s to reward
+1288.887: WAIT ZONE: 2 s to reward
+1289.922: WAIT ZONE: 1 s to reward
+1289.965: REWARD: 3 pellets in WZ 3.
+1291.656: STEP solar arc
+1302.535: Exit Zone 3.
+1302.535: Enter Zone 7.
+1304.270: Exit Zone 7.
+1304.270: Enter Zone 9.
+1305.237: OFFER PRESENTED: 1 s at OZ 4
+1305.237: Exit Zone 9.
+1305.237: Enter Zone 8.
+1306.238: OFFER ZONE: 1 s to reward
+1306.338: ACCEPT: 1 s to reward in WZ 4
+1306.338: Exit Zone 8.
+1306.338: Enter Zone 4.
+1307.341: WAIT ZONE: 1 s to reward
+1307.384: REWARD: 2 pellets in WZ 4.
+1317.382: STEP solar arc
+1318.318: Exit Zone 4.
+1318.318: Enter Zone 8.
+1319.817: Exit Zone 8.
+1319.817: Enter Zone 9.
+1320.452: OFFER PRESENTED: 18 s at OZ 1
+1320.452: Exit Zone 9.
+1320.452: Enter Zone 5.
+1321.454: OFFER ZONE: 18 s to reward
+1322.388: ACCEPT: 18 s to reward in WZ 1
+1322.388: Exit Zone 5.
+1322.388: Enter Zone 1.
+1323.423: WAIT ZONE: 18 s to reward
+1324.424: WAIT ZONE: 17 s to reward
+1325.457: WAIT ZONE: 16 s to reward
+1326.458: WAIT ZONE: 15 s to reward
+1327.493: WAIT ZONE: 14 s to reward
+1328.527: WAIT ZONE: 13 s to reward
+1329.528: WAIT ZONE: 12 s to reward
+1330.531: WAIT ZONE: 11 s to reward
+1331.529: WAIT ZONE: 10 s to reward
+1332.564: WAIT ZONE: 9 s to reward
+1333.566: WAIT ZONE: 8 s to reward
+1334.569: WAIT ZONE: 7 s to reward
+1335.600: WAIT ZONE: 6 s to reward
+1336.601: WAIT ZONE: 5 s to reward
+1337.601: WAIT ZONE: 4 s to reward
+1338.606: WAIT ZONE: 3 s to reward
+1339.605: WAIT ZONE: 2 s to reward
+1340.606: WAIT ZONE: 1 s to reward
+1340.650: REWARD: 1 pellets in WZ 1.
+1343.111: STEP solar arc
+1349.083: Exit Zone 1.
+1349.083: Enter Zone 5.
+1349.850: Exit Zone 5.
+1349.850: Enter Zone 9.
+1350.482: OFFER PRESENTED: 4 s at OZ 2
+1350.482: Exit Zone 9.
+1350.482: Enter Zone 6.
+1351.485: OFFER ZONE: 4 s to reward
+1351.649: ACCEPT: 4 s to reward in WZ 2
+1351.649: Exit Zone 6.
+1351.649: Enter Zone 2.
+1352.652: WAIT ZONE: 4 s to reward
+1353.685: WAIT ZONE: 3 s to reward
+1354.687: WAIT ZONE: 2 s to reward
+1355.690: WAIT ZONE: 1 s to reward
+1355.731: REWARD: 2 pellets in WZ 2.
+1368.835: STEP solar arc
+1369.570: Exit Zone 2.
+1369.570: Enter Zone 6.
+1370.370: Exit Zone 6.
+1370.370: Enter Zone 9.
+1370.870: OFFER PRESENTED: 10 s at OZ 3
+1370.870: Exit Zone 9.
+1370.870: Enter Zone 7.
+1371.903: OFFER ZONE: 10 s to reward
+1372.740: ACCEPT: 10 s to reward in WZ 3
+1372.740: Exit Zone 7.
+1372.740: Enter Zone 3.
+1373.739: WAIT ZONE: 10 s to reward
+1374.741: WAIT ZONE: 9 s to reward
+1375.744: WAIT ZONE: 8 s to reward
+1376.775: WAIT ZONE: 7 s to reward
+1377.776: WAIT ZONE: 6 s to reward
+1378.777: WAIT ZONE: 5 s to reward
+1379.778: WAIT ZONE: 4 s to reward
+1380.781: WAIT ZONE: 3 s to reward
+1381.782: WAIT ZONE: 2 s to reward
+1382.784: WAIT ZONE: 1 s to reward
+1382.825: REWARD: 3 pellets in WZ 3.
+1394.495: Exit Zone 3.
+1394.495: Enter Zone 7.
+1394.561: STEP solar arc
+1395.729: Exit Zone 7.
+1395.729: Enter Zone 9.
+1396.564: OFFER PRESENTED: 28 s at OZ 4
+1396.564: Exit Zone 9.
+1396.564: Enter Zone 8.
+1397.564: OFFER ZONE: 28 s to reward
+1398.601: SKIP out of OZ 4
+1398.601: Exit Zone 8.
+1398.601: Enter Zone 9.
+1399.133: OFFER PRESENTED: 20 s at OZ 1
+1399.133: Exit Zone 9.
+1399.133: Enter Zone 5.
+1400.132: OFFER ZONE: 20 s to reward
+1401.169: OFFER ZONE: 20 s to reward
+1401.234: SKIP out of OZ 1
+1401.234: Exit Zone 5.
+1401.234: Enter Zone 9.
+1401.866: OFFER PRESENTED: 38 s at OZ 2
+1401.866: Exit Zone 9.
+1401.866: Enter Zone 6.
+1402.868: OFFER ZONE: 38 s to reward
+1403.906: OFFER ZONE: 38 s to reward
+1404.205: SKIP out of OZ 2
+1404.205: Exit Zone 6.
+1404.205: Enter Zone 9.
+1404.805: OFFER PRESENTED: 30 s at OZ 3
+1404.805: Exit Zone 9.
+1404.805: Enter Zone 7.
+1405.806: OFFER ZONE: 30 s to reward
+1406.806: SKIP out of OZ 3
+1406.806: Exit Zone 7.
+1406.806: Enter Zone 9.
+1407.574: OFFER PRESENTED: 3 s at OZ 4
+1407.574: Exit Zone 9.
+1407.574: Enter Zone 8.
+1408.540: ACCEPT: 3 s to reward in WZ 4
+1408.540: Exit Zone 8.
+1408.540: Enter Zone 4.
+1409.544: WAIT ZONE: 3 s to reward
+1410.543: WAIT ZONE: 2 s to reward
+1411.545: WAIT ZONE: 1 s to reward
+1411.589: REWARD: 2 pellets in WZ 4.
+1420.286: STEP solar arc
+1423.522: Exit Zone 4.
+1423.522: Enter Zone 8.
+1424.627: Exit Zone 8.
+1424.627: Enter Zone 9.
+1425.156: OFFER PRESENTED: 34 s at OZ 1
+1425.156: Exit Zone 9.
+1425.156: Enter Zone 5.
+1426.159: OFFER ZONE: 34 s to reward
+1427.194: OFFER ZONE: 34 s to reward
+1427.727: SKIP out of OZ 1
+1427.727: Exit Zone 5.
+1427.727: Enter Zone 9.
+1428.495: OFFER PRESENTED: 16 s at OZ 2
+1428.495: Exit Zone 9.
+1428.495: Enter Zone 6.
+1429.498: ACCEPT: 16 s to reward in WZ 2
+1429.498: Exit Zone 6.
+1429.498: Enter Zone 2.
+1430.495: WAIT ZONE: 16 s to reward
+1431.530: WAIT ZONE: 15 s to reward
+1432.533: WAIT ZONE: 14 s to reward
+1433.536: WAIT ZONE: 13 s to reward
+1434.568: WAIT ZONE: 12 s to reward
+1435.569: WAIT ZONE: 11 s to reward
+1436.568: WAIT ZONE: 10 s to reward
+1437.602: WAIT ZONE: 9 s to reward
+1438.606: WAIT ZONE: 8 s to reward
+1439.638: WAIT ZONE: 7 s to reward
+1440.641: WAIT ZONE: 6 s to reward
+1441.673: WAIT ZONE: 5 s to reward
+1442.709: WAIT ZONE: 4 s to reward
+1443.711: WAIT ZONE: 3 s to reward
+1444.744: WAIT ZONE: 2 s to reward
+1445.777: WAIT ZONE: 1 s to reward
+1445.822: REWARD: 2 pellets in WZ 2.
+1446.011: STEP solar arc
+1455.022: Exit Zone 2.
+1455.022: Enter Zone 6.
+1456.058: Exit Zone 6.
+1456.058: Enter Zone 9.
+1456.624: OFFER PRESENTED: 21 s at OZ 3
+1456.624: Exit Zone 9.
+1456.624: Enter Zone 7.
+1457.622: OFFER ZONE: 21 s to reward
+1458.658: OFFER ZONE: 21 s to reward
+1458.700: ACCEPT: 21 s to reward in WZ 3
+1458.700: Exit Zone 7.
+1458.700: Enter Zone 3.
+1459.694: WAIT ZONE: 21 s to reward
+1460.727: WAIT ZONE: 20 s to reward
+1461.728: WAIT ZONE: 19 s to reward
+1462.761: WAIT ZONE: 18 s to reward
+1463.796: WAIT ZONE: 17 s to reward
+1464.830: WAIT ZONE: 16 s to reward
+1465.830: WAIT ZONE: 15 s to reward
+1466.866: WAIT ZONE: 14 s to reward
+1467.901: WAIT ZONE: 13 s to reward
+1468.904: WAIT ZONE: 12 s to reward
+1469.934: WAIT ZONE: 11 s to reward
+1470.936: WAIT ZONE: 10 s to reward
+1471.737: STEP solar arc
+1471.937: WAIT ZONE: 9 s to reward
+1472.971: WAIT ZONE: 8 s to reward
+1474.005: WAIT ZONE: 7 s to reward
+1475.040: WAIT ZONE: 6 s to reward
+1476.075: WAIT ZONE: 5 s to reward
+1477.075: WAIT ZONE: 4 s to reward
+1478.077: WAIT ZONE: 3 s to reward
+1479.079: WAIT ZONE: 2 s to reward
+1480.078: WAIT ZONE: 1 s to reward
+1480.122: REWARD: 3 pellets in WZ 3.
+1492.758: Exit Zone 3.
+1492.758: Enter Zone 7.
+1494.258: Exit Zone 7.
+1494.258: Enter Zone 9.
+1495.330: OFFER PRESENTED: 35 s at OZ 4
+1495.330: Exit Zone 9.
+1495.330: Enter Zone 8.
+1496.327: OFFER ZONE: 35 s to reward
+1497.364: OFFER ZONE: 35 s to reward
+1497.464: STEP solar arc
+1497.565: SKIP out of OZ 4
+1497.565: Exit Zone 8.
+1497.565: Enter Zone 9.
+1498.097: OFFER PRESENTED: 40 s at OZ 1
+1498.097: Exit Zone 9.
+1498.097: Enter Zone 5.
+1499.131: OFFER ZONE: 40 s to reward
+1500.166: OFFER ZONE: 40 s to reward
+1501.203: OFFER ZONE: 40 s to reward
+1502.235: OFFER ZONE: 40 s to reward
+1503.268: OFFER ZONE: 40 s to reward
+1504.303: OFFER ZONE: 40 s to reward
+1505.340: OFFER ZONE: 40 s to reward
+1506.108: SKIP out of OZ 1
+1506.108: Exit Zone 5.
+1506.108: Enter Zone 9.
+1509.310: OFFER PRESENTED: 34 s at OZ 2
+1509.310: Exit Zone 9.
+1509.310: Enter Zone 6.
+1510.312: OFFER ZONE: 34 s to reward
+1510.878: SKIP out of OZ 2
+1510.878: Exit Zone 6.
+1510.878: Enter Zone 9.
+1511.546: OFFER PRESENTED: 2 s at OZ 3
+1511.546: Exit Zone 9.
+1511.546: Enter Zone 7.
+1512.544: OFFER ZONE: 2 s to reward
+1513.044: ACCEPT: 2 s to reward in WZ 3
+1513.044: Exit Zone 7.
+1513.044: Enter Zone 3.
+1514.046: WAIT ZONE: 2 s to reward
+1515.049: WAIT ZONE: 1 s to reward
+1515.090: REWARD: 3 pellets in WZ 3.
+1523.188: STEP solar arc
+1527.095: Exit Zone 3.
+1527.095: Enter Zone 7.
+1529.395: Exit Zone 7.
+1529.395: Enter Zone 9.
+1530.729: OFFER PRESENTED: 14 s at OZ 4
+1530.729: Exit Zone 9.
+1530.729: Enter Zone 8.
+1531.765: OFFER ZONE: 14 s to reward
+1532.000: ACCEPT: 14 s to reward in WZ 4
+1532.000: Exit Zone 8.
+1532.000: Enter Zone 4.
+1533.000: WAIT ZONE: 14 s to reward
+1534.033: WAIT ZONE: 13 s to reward
+1535.033: WAIT ZONE: 12 s to reward
+1536.068: WAIT ZONE: 11 s to reward
+1537.068: WAIT ZONE: 10 s to reward
+1538.103: WAIT ZONE: 9 s to reward
+1539.139: WAIT ZONE: 8 s to reward
+1540.141: WAIT ZONE: 7 s to reward
+1541.141: WAIT ZONE: 6 s to reward
+1542.143: WAIT ZONE: 5 s to reward
+1543.175: WAIT ZONE: 4 s to reward
+1544.176: WAIT ZONE: 3 s to reward
+1545.180: WAIT ZONE: 2 s to reward
+1546.181: WAIT ZONE: 1 s to reward
+1546.224: REWARD: 2 pellets in WZ 4.
+1548.919: STEP solar arc
+1574.642: STEP solar arc
+1584.883: Exit Zone 4.
+1584.883: Enter Zone 8.
+1585.988: Exit Zone 8.
+1585.988: Enter Zone 9.
+1586.753: OFFER PRESENTED: 31 s at OZ 1
+1586.753: Exit Zone 9.
+1586.753: Enter Zone 5.
+1587.756: OFFER ZONE: 31 s to reward
+1588.621: SKIP out of OZ 1
+1588.621: Exit Zone 5.
+1588.621: Enter Zone 9.
+1589.456: OFFER PRESENTED: 31 s at OZ 2
+1589.456: Exit Zone 9.
+1589.456: Enter Zone 6.
+1590.458: OFFER ZONE: 31 s to reward
+1591.492: OFFER ZONE: 31 s to reward
+1591.992: SKIP out of OZ 2
+1591.992: Exit Zone 6.
+1591.992: Enter Zone 9.
+1592.627: OFFER PRESENTED: 6 s at OZ 3
+1592.627: Exit Zone 9.
+1592.627: Enter Zone 7.
+1593.626: OFFER ZONE: 6 s to reward
+1594.460: ACCEPT: 6 s to reward in WZ 3
+1594.460: Exit Zone 7.
+1594.460: Enter Zone 3.
+1595.462: WAIT ZONE: 6 s to reward
+1596.461: WAIT ZONE: 5 s to reward
+1597.463: WAIT ZONE: 4 s to reward
+1598.466: WAIT ZONE: 3 s to reward
+1599.467: WAIT ZONE: 2 s to reward
+1600.367: STEP solar arc
+1600.470: WAIT ZONE: 1 s to reward
+1600.508: REWARD: 3 pellets in WZ 3.
+1614.681: Exit Zone 3.
+1614.681: Enter Zone 7.
+1616.450: Exit Zone 7.
+1616.450: Enter Zone 9.
+1617.885: OFFER PRESENTED: 16 s at OZ 4
+1617.885: Exit Zone 9.
+1617.885: Enter Zone 8.
+1618.885: OFFER ZONE: 16 s to reward
+1619.685: ACCEPT: 16 s to reward in WZ 4
+1619.685: Exit Zone 8.
+1619.685: Enter Zone 4.
+1620.721: WAIT ZONE: 16 s to reward
+1621.753: WAIT ZONE: 15 s to reward
+1622.759: WAIT ZONE: 14 s to reward
+1623.790: WAIT ZONE: 13 s to reward
+1624.823: WAIT ZONE: 12 s to reward
+1625.858: WAIT ZONE: 11 s to reward
+1626.093: STEP solar arc
+1626.860: WAIT ZONE: 10 s to reward
+1627.863: WAIT ZONE: 9 s to reward
+1628.863: WAIT ZONE: 8 s to reward
+1629.863: WAIT ZONE: 7 s to reward
+1630.864: WAIT ZONE: 6 s to reward
+1631.866: WAIT ZONE: 5 s to reward
+1632.867: WAIT ZONE: 4 s to reward
+1633.867: WAIT ZONE: 3 s to reward
+1634.869: WAIT ZONE: 2 s to reward
+1635.903: WAIT ZONE: 1 s to reward
+1635.944: REWARD: 2 pellets in WZ 4.
+1644.743: Exit Zone 4.
+1644.743: Enter Zone 8.
+1646.281: Exit Zone 8.
+1646.281: Enter Zone 9.
+1647.082: OFFER PRESENTED: 5 s at OZ 1
+1647.082: Exit Zone 9.
+1647.082: Enter Zone 5.
+1648.113: OFFER ZONE: 5 s to reward
+1648.549: ACCEPT: 5 s to reward in WZ 1
+1648.549: Exit Zone 5.
+1648.549: Enter Zone 1.
+1649.551: WAIT ZONE: 5 s to reward
+1650.549: WAIT ZONE: 4 s to reward
+1651.584: WAIT ZONE: 3 s to reward
+1651.817: STEP solar arc
+1652.586: WAIT ZONE: 2 s to reward
+1653.588: WAIT ZONE: 1 s to reward
+1653.629: REWARD: 1 pellets in WZ 1.
+1665.499: Exit Zone 1.
+1665.499: Enter Zone 5.
+1666.169: Exit Zone 5.
+1666.169: Enter Zone 9.
+1667.167: OFFER PRESENTED: 12 s at OZ 2
+1667.167: Exit Zone 9.
+1667.167: Enter Zone 6.
+1668.168: OFFER ZONE: 12 s to reward
+1669.169: ACCEPT: 12 s to reward in WZ 2
+1669.169: Exit Zone 6.
+1669.169: Enter Zone 2.
+1670.172: WAIT ZONE: 12 s to reward
+1671.173: WAIT ZONE: 11 s to reward
+1672.173: WAIT ZONE: 10 s to reward
+1673.175: WAIT ZONE: 9 s to reward
+1674.172: WAIT ZONE: 8 s to reward
+1675.179: WAIT ZONE: 7 s to reward
+1676.176: WAIT ZONE: 6 s to reward
+1677.176: WAIT ZONE: 5 s to reward
+1677.560: STEP solar arc
+1678.176: WAIT ZONE: 4 s to reward
+1679.178: WAIT ZONE: 3 s to reward
+1680.213: WAIT ZONE: 2 s to reward
+1681.213: WAIT ZONE: 1 s to reward
+1681.257: REWARD: 2 pellets in WZ 2.
+1703.271: STEP solar arc
+1707.341: Exit Zone 2.
+1707.341: Enter Zone 6.
+1708.343: Exit Zone 6.
+1708.343: Enter Zone 9.
+1709.042: OFFER PRESENTED: 12 s at OZ 3
+1709.042: Exit Zone 9.
+1709.042: Enter Zone 7.
+1710.046: OFFER ZONE: 12 s to reward
+1710.644: ACCEPT: 12 s to reward in WZ 3
+1710.644: Exit Zone 7.
+1710.644: Enter Zone 3.
+1711.646: WAIT ZONE: 12 s to reward
+1712.647: WAIT ZONE: 11 s to reward
+1713.645: WAIT ZONE: 10 s to reward
+1714.649: WAIT ZONE: 9 s to reward
+1715.649: WAIT ZONE: 8 s to reward
+1716.682: WAIT ZONE: 7 s to reward
+1717.685: WAIT ZONE: 6 s to reward
+1718.719: WAIT ZONE: 5 s to reward
+1719.752: WAIT ZONE: 4 s to reward
+1720.786: WAIT ZONE: 3 s to reward
+1721.820: WAIT ZONE: 2 s to reward
+1722.825: WAIT ZONE: 1 s to reward
+1722.863: REWARD: 3 pellets in WZ 3.
+1728.997: STEP solar arc
+1741.074: Exit Zone 3.
+1741.074: Enter Zone 7.
+1742.877: Exit Zone 7.
+1742.877: Enter Zone 3.
+1743.042: Exit Zone 3.
+1743.042: Enter Zone 7.
+1743.710: Exit Zone 7.
+1743.710: Enter Zone 9.
+1744.679: Exit Zone 9.
+1744.679: Enter Zone 7.
+1747.815: Exit Zone 7.
+1747.815: Enter Zone 9.
+1748.717: OFFER PRESENTED: 2 s at OZ 4
+1748.717: Exit Zone 9.
+1748.717: Enter Zone 8.
+1749.717: OFFER ZONE: 2 s to reward
+1749.985: ACCEPT: 2 s to reward in WZ 4
+1749.985: Exit Zone 8.
+1749.985: Enter Zone 4.
+1750.985: WAIT ZONE: 2 s to reward
+1751.987: WAIT ZONE: 1 s to reward
+1752.031: REWARD: 2 pellets in WZ 4.
+1754.721: STEP solar arc
+1759.626: Exit Zone 4.
+1759.626: Enter Zone 8.
+1760.993: Exit Zone 8.
+1760.993: Enter Zone 9.
+1761.895: OFFER PRESENTED: 19 s at OZ 1
+1761.895: Exit Zone 9.
+1761.895: Enter Zone 5.
+1762.898: OFFER ZONE: 19 s to reward
+1763.931: OFFER ZONE: 19 s to reward
+1764.297: SKIP out of OZ 1
+1764.297: Exit Zone 5.
+1764.297: Enter Zone 9.
+1765.098: OFFER PRESENTED: 9 s at OZ 2
+1765.098: Exit Zone 9.
+1765.098: Enter Zone 6.
+1766.134: OFFER ZONE: 9 s to reward
+1766.834: ACCEPT: 9 s to reward in WZ 2
+1766.834: Exit Zone 6.
+1766.834: Enter Zone 2.
+1767.867: WAIT ZONE: 9 s to reward
+1768.869: WAIT ZONE: 8 s to reward
+1769.902: WAIT ZONE: 7 s to reward
+1770.905: WAIT ZONE: 6 s to reward
+1771.906: WAIT ZONE: 5 s to reward
+1772.908: WAIT ZONE: 4 s to reward
+1773.940: WAIT ZONE: 3 s to reward
+1774.940: WAIT ZONE: 2 s to reward
+1775.942: WAIT ZONE: 1 s to reward
+1775.986: REWARD: 2 pellets in WZ 2.
+1780.448: STEP solar arc
+1786.219: Exit Zone 2.
+1786.219: Enter Zone 6.
+1787.321: Exit Zone 6.
+1787.321: Enter Zone 9.
+1788.057: OFFER PRESENTED: 35 s at OZ 3
+1788.057: Exit Zone 9.
+1788.057: Enter Zone 7.
+1789.056: OFFER ZONE: 35 s to reward
+1789.990: SKIP out of OZ 3
+1789.990: Exit Zone 7.
+1789.990: Enter Zone 9.
+1790.925: OFFER PRESENTED: 8 s at OZ 4
+1790.925: Exit Zone 9.
+1790.925: Enter Zone 8.
+1791.926: OFFER ZONE: 8 s to reward
+1792.960: OFFER ZONE: 8 s to reward
+1793.794: ACCEPT: 8 s to reward in WZ 4
+1793.794: Exit Zone 8.
+1793.794: Enter Zone 4.
+1794.827: WAIT ZONE: 8 s to reward
+1795.831: WAIT ZONE: 7 s to reward
+1796.829: WAIT ZONE: 6 s to reward
+1797.865: WAIT ZONE: 5 s to reward
+1798.865: WAIT ZONE: 4 s to reward
+1799.867: WAIT ZONE: 3 s to reward
+1800.870: WAIT ZONE: 2 s to reward
+1801.901: WAIT ZONE: 1 s to reward
+1801.945: REWARD: 2 pellets in WZ 4.
+1806.174: STEP solar arc
+1814.148: Exit Zone 4.
+1814.148: Enter Zone 8.
+1815.250: Exit Zone 8.
+1815.250: Enter Zone 9.
+1815.915: OFFER PRESENTED: 14 s at OZ 1
+1815.915: Exit Zone 9.
+1815.915: Enter Zone 5.
+1816.919: OFFER ZONE: 14 s to reward
+1817.919: SKIP out of OZ 1
+1817.919: Exit Zone 5.
+1817.919: Enter Zone 9.
+1818.754: OFFER PRESENTED: 35 s at OZ 2
+1818.754: Exit Zone 9.
+1818.754: Enter Zone 6.
+1819.751: OFFER ZONE: 35 s to reward
+1820.554: SKIP out of OZ 2
+1820.554: Exit Zone 6.
+1820.554: Enter Zone 9.
+1821.224: OFFER PRESENTED: 17 s at OZ 3
+1821.224: Exit Zone 9.
+1821.224: Enter Zone 7.
+1822.255: OFFER ZONE: 17 s to reward
+1822.757: ACCEPT: 17 s to reward in WZ 3
+1822.757: Exit Zone 7.
+1822.757: Enter Zone 3.
+1823.756: WAIT ZONE: 17 s to reward
+1824.791: WAIT ZONE: 16 s to reward
+1825.793: WAIT ZONE: 15 s to reward
+1826.827: WAIT ZONE: 14 s to reward
+1827.828: WAIT ZONE: 13 s to reward
+1828.828: WAIT ZONE: 12 s to reward
+1829.830: WAIT ZONE: 11 s to reward
+1830.863: WAIT ZONE: 10 s to reward
+1831.866: WAIT ZONE: 9 s to reward
+1831.908: STEP solar arc
+1832.899: WAIT ZONE: 8 s to reward
+1833.899: WAIT ZONE: 7 s to reward
+1834.934: WAIT ZONE: 6 s to reward
+1835.938: WAIT ZONE: 5 s to reward
+1836.937: WAIT ZONE: 4 s to reward
+1837.939: WAIT ZONE: 3 s to reward
+1838.940: WAIT ZONE: 2 s to reward
+1839.972: WAIT ZONE: 1 s to reward
+1840.016: REWARD: 3 pellets in WZ 3.
+1857.159: Exit Zone 3.
+1857.159: Enter Zone 7.
+1857.623: STEP solar arc
+1858.893: Exit Zone 7.
+1858.893: Enter Zone 9.
+1860.025: OFFER PRESENTED: 5 s at OZ 4
+1860.025: Exit Zone 9.
+1860.025: Enter Zone 8.
+1861.030: OFFER ZONE: 5 s to reward
+1861.260: ACCEPT: 5 s to reward in WZ 4
+1861.260: Exit Zone 8.
+1861.260: Enter Zone 4.
+1862.262: WAIT ZONE: 5 s to reward
+1863.262: WAIT ZONE: 4 s to reward
+1864.265: WAIT ZONE: 3 s to reward
+1865.299: WAIT ZONE: 2 s to reward
+1866.301: WAIT ZONE: 1 s to reward
+1866.345: REWARD: 2 pellets in WZ 4.
+1874.409: Exit Zone 4.
+1874.409: Enter Zone 8.
+1883.151: Exit Zone 8.
+1883.151: Enter Zone 9.
+1883.352: STEP solar arc
+1883.985: OFFER PRESENTED: 4 s at OZ 1
+1883.985: Exit Zone 9.
+1883.985: Enter Zone 5.
+1884.986: OFFER ZONE: 4 s to reward
+1885.487: ACCEPT: 4 s to reward in WZ 1
+1885.487: Exit Zone 5.
+1885.487: Enter Zone 1.
+1886.520: WAIT ZONE: 4 s to reward
+1887.523: WAIT ZONE: 3 s to reward
+1888.525: WAIT ZONE: 2 s to reward
+1889.525: WAIT ZONE: 1 s to reward
+1889.567: REWARD: 1 pellets in WZ 1.
+1902.438: Exit Zone 1.
+1902.438: Enter Zone 5.
+1903.337: Exit Zone 5.
+1903.337: Enter Zone 9.
+1904.105: OFFER PRESENTED: 8 s at OZ 2
+1904.105: Exit Zone 9.
+1904.105: Enter Zone 6.
+1905.138: OFFER ZONE: 8 s to reward
+1905.641: ACCEPT: 8 s to reward in WZ 2
+1905.641: Exit Zone 6.
+1905.641: Enter Zone 2.
+1906.672: WAIT ZONE: 8 s to reward
+1907.673: WAIT ZONE: 7 s to reward
+1908.675: WAIT ZONE: 6 s to reward
+1909.077: STEP solar arc
+1909.677: WAIT ZONE: 5 s to reward
+1910.710: WAIT ZONE: 4 s to reward
+1911.712: WAIT ZONE: 3 s to reward
+1912.713: WAIT ZONE: 2 s to reward
+1913.748: WAIT ZONE: 1 s to reward
+1913.788: REWARD: 2 pellets in WZ 2.
+1920.419: Exit Zone 2.
+1920.419: Enter Zone 6.
+1921.621: Exit Zone 6.
+1921.621: Enter Zone 9.
+1922.390: OFFER PRESENTED: 36 s at OZ 3
+1922.390: Exit Zone 9.
+1922.390: Enter Zone 7.
+1923.392: OFFER ZONE: 36 s to reward
+1924.424: OFFER ZONE: 36 s to reward
+1924.794: SKIP out of OZ 3
+1924.794: Exit Zone 7.
+1924.794: Enter Zone 9.
+1925.626: OFFER PRESENTED: 12 s at OZ 4
+1925.626: Exit Zone 9.
+1925.626: Enter Zone 8.
+1926.628: OFFER ZONE: 12 s to reward
+1926.759: ACCEPT: 12 s to reward in WZ 4
+1926.759: Exit Zone 8.
+1926.759: Enter Zone 4.
+1927.761: WAIT ZONE: 12 s to reward
+1928.795: WAIT ZONE: 11 s to reward
+1929.796: WAIT ZONE: 10 s to reward
+1930.830: WAIT ZONE: 9 s to reward
+1931.865: WAIT ZONE: 8 s to reward
+1932.898: WAIT ZONE: 7 s to reward
+1933.934: WAIT ZONE: 6 s to reward
+1934.803: STEP solar arc
+1934.967: WAIT ZONE: 5 s to reward
+1935.971: WAIT ZONE: 4 s to reward
+1936.971: WAIT ZONE: 3 s to reward
+1938.005: WAIT ZONE: 2 s to reward
+1939.007: WAIT ZONE: 1 s to reward
+1939.049: REWARD: 2 pellets in WZ 4.
+1946.782: Exit Zone 4.
+1946.782: Enter Zone 8.
+1948.283: Exit Zone 8.
+1948.283: Enter Zone 9.
+1949.150: OFFER PRESENTED: 33 s at OZ 1
+1949.150: Exit Zone 9.
+1949.150: Enter Zone 5.
+1950.152: OFFER ZONE: 33 s to reward
+1950.919: SKIP out of OZ 1
+1950.919: Exit Zone 5.
+1950.919: Enter Zone 9.
+1951.719: OFFER PRESENTED: 11 s at OZ 2
+1951.719: Exit Zone 9.
+1951.719: Enter Zone 6.
+1952.721: OFFER ZONE: 11 s to reward
+1953.754: OFFER ZONE: 11 s to reward
+1953.921: SKIP out of OZ 2
+1953.921: Exit Zone 6.
+1953.921: Enter Zone 9.
+1954.522: OFFER PRESENTED: 29 s at OZ 3
+1954.522: Exit Zone 9.
+1954.522: Enter Zone 7.
+1955.522: OFFER ZONE: 29 s to reward
+1956.555: OFFER ZONE: 29 s to reward
+1957.591: OFFER ZONE: 29 s to reward
+1957.792: SKIP out of OZ 3
+1957.792: Exit Zone 7.
+1957.792: Enter Zone 9.
+1958.528: OFFER PRESENTED: 4 s at OZ 4
+1958.528: Exit Zone 9.
+1958.528: Enter Zone 8.
+1959.526: OFFER ZONE: 4 s to reward
+1959.660: ACCEPT: 4 s to reward in WZ 4
+1959.660: Exit Zone 8.
+1959.660: Enter Zone 4.
+1960.526: STEP solar arc
+1960.660: WAIT ZONE: 4 s to reward
+1961.660: WAIT ZONE: 3 s to reward
+1962.664: WAIT ZONE: 2 s to reward
+1963.662: WAIT ZONE: 1 s to reward
+1963.709: REWARD: 2 pellets in WZ 4.
+1972.907: Exit Zone 4.
+1972.907: Enter Zone 8.
+1974.208: Exit Zone 8.
+1974.208: Enter Zone 9.
+1975.009: OFFER PRESENTED: 38 s at OZ 1
+1975.009: Exit Zone 9.
+1975.009: Enter Zone 5.
+1976.008: OFFER ZONE: 38 s to reward
+1976.645: SKIP out of OZ 1
+1976.645: Exit Zone 5.
+1976.645: Enter Zone 9.
+1977.544: OFFER PRESENTED: 28 s at OZ 2
+1977.544: Exit Zone 9.
+1977.544: Enter Zone 6.
+1978.546: OFFER ZONE: 28 s to reward
+1979.314: SKIP out of OZ 2
+1979.314: Exit Zone 6.
+1979.314: Enter Zone 9.
+1980.079: OFFER PRESENTED: 13 s at OZ 3
+1980.079: Exit Zone 9.
+1980.079: Enter Zone 7.
+1981.083: OFFER ZONE: 13 s to reward
+1981.650: ACCEPT: 13 s to reward in WZ 3
+1981.650: Exit Zone 7.
+1981.650: Enter Zone 3.
+1982.653: WAIT ZONE: 13 s to reward
+1983.650: WAIT ZONE: 12 s to reward
+1984.654: WAIT ZONE: 11 s to reward
+1985.655: WAIT ZONE: 10 s to reward
+1986.255: STEP solar arc
+1986.656: WAIT ZONE: 9 s to reward
+1987.686: WAIT ZONE: 8 s to reward
+1988.688: WAIT ZONE: 7 s to reward
+1989.724: WAIT ZONE: 6 s to reward
+1990.726: WAIT ZONE: 5 s to reward
+1991.758: WAIT ZONE: 4 s to reward
+1992.761: WAIT ZONE: 3 s to reward
+1993.761: WAIT ZONE: 2 s to reward
+1994.793: WAIT ZONE: 1 s to reward
+1994.837: REWARD: 3 pellets in WZ 3.
+2011.981: STEP solar arc
+2014.248: Exit Zone 3.
+2014.248: Enter Zone 7.
+2017.752: Exit Zone 7.
+2017.752: Enter Zone 9.
+2018.985: OFFER PRESENTED: 15 s at OZ 4
+2018.985: Exit Zone 9.
+2018.985: Enter Zone 8.
+2019.989: OFFER ZONE: 15 s to reward
+2020.286: ACCEPT: 15 s to reward in WZ 4
+2020.286: Exit Zone 8.
+2020.286: Enter Zone 4.
+2021.288: WAIT ZONE: 15 s to reward
+2022.323: WAIT ZONE: 14 s to reward
+2023.355: WAIT ZONE: 13 s to reward
+2024.359: WAIT ZONE: 12 s to reward
+2025.391: WAIT ZONE: 11 s to reward
+2026.392: WAIT ZONE: 10 s to reward
+2027.395: WAIT ZONE: 9 s to reward
+2028.395: WAIT ZONE: 8 s to reward
+2029.395: WAIT ZONE: 7 s to reward
+2030.397: WAIT ZONE: 6 s to reward
+2031.432: WAIT ZONE: 5 s to reward
+2032.433: WAIT ZONE: 4 s to reward
+2033.466: WAIT ZONE: 3 s to reward
+2034.469: WAIT ZONE: 2 s to reward
+2035.468: WAIT ZONE: 1 s to reward
+2035.512: REWARD: 2 pellets in WZ 4.
+2037.707: STEP solar arc
+2043.647: Exit Zone 4.
+2043.647: Enter Zone 8.
+2045.515: Exit Zone 8.
+2045.515: Enter Zone 9.
+2046.482: OFFER PRESENTED: 10 s at OZ 1
+2046.482: Exit Zone 9.
+2046.482: Enter Zone 5.
+2047.481: OFFER ZONE: 10 s to reward
+2048.347: ACCEPT: 10 s to reward in WZ 1
+2048.347: Exit Zone 5.
+2048.347: Enter Zone 1.
+2049.351: WAIT ZONE: 10 s to reward
+2050.384: WAIT ZONE: 9 s to reward
+2051.386: WAIT ZONE: 8 s to reward
+2052.386: WAIT ZONE: 7 s to reward
+2053.419: WAIT ZONE: 6 s to reward
+2054.455: WAIT ZONE: 5 s to reward
+2055.457: WAIT ZONE: 4 s to reward
+2056.458: WAIT ZONE: 3 s to reward
+2057.490: WAIT ZONE: 2 s to reward
+2058.492: WAIT ZONE: 1 s to reward
+2058.535: REWARD: 1 pellets in WZ 1.
+2063.432: STEP solar arc
+2070.371: Exit Zone 1.
+2070.371: Enter Zone 5.
+2071.136: Exit Zone 5.
+2071.136: Enter Zone 9.
+2071.841: OFFER PRESENTED: 22 s at OZ 2
+2071.841: Exit Zone 9.
+2071.841: Enter Zone 6.
+2072.838: OFFER ZONE: 22 s to reward
+2073.874: OFFER ZONE: 22 s to reward
+2074.042: SKIP out of OZ 2
+2074.042: Exit Zone 6.
+2074.042: Enter Zone 9.
+2074.610: OFFER PRESENTED: 3 s at OZ 3
+2074.610: Exit Zone 9.
+2074.610: Enter Zone 7.
+2075.609: OFFER ZONE: 3 s to reward
+2075.910: ACCEPT: 3 s to reward in WZ 3
+2075.910: Exit Zone 7.
+2075.910: Enter Zone 3.
+2076.912: WAIT ZONE: 3 s to reward
+2077.911: WAIT ZONE: 2 s to reward
+2078.912: WAIT ZONE: 1 s to reward
+2078.955: REWARD: 3 pellets in WZ 3.
+2089.156: STEP solar arc
+2093.496: Exit Zone 3.
+2093.496: Enter Zone 7.
+2095.096: Exit Zone 7.
+2095.096: Enter Zone 9.
+2096.396: OFFER PRESENTED: 40 s at OZ 4
+2096.396: Exit Zone 9.
+2096.396: Enter Zone 8.
+2097.431: OFFER ZONE: 40 s to reward
+2098.465: OFFER ZONE: 40 s to reward
+2098.601: SKIP out of OZ 4
+2098.601: Exit Zone 8.
+2098.601: Enter Zone 9.
+2099.299: OFFER PRESENTED: 11 s at OZ 1
+2099.299: Exit Zone 9.
+2099.299: Enter Zone 5.
+2100.299: OFFER ZONE: 11 s to reward
+2100.934: SKIP out of OZ 1
+2100.934: Exit Zone 5.
+2100.934: Enter Zone 9.
+2101.903: OFFER PRESENTED: 13 s at OZ 2
+2101.903: Exit Zone 9.
+2101.903: Enter Zone 6.
+2102.901: OFFER ZONE: 13 s to reward
+2103.940: OFFER ZONE: 13 s to reward
+2104.473: SKIP out of OZ 2
+2104.473: Exit Zone 6.
+2104.473: Enter Zone 9.
+2105.172: OFFER PRESENTED: 16 s at OZ 3
+2105.172: Exit Zone 9.
+2105.172: Enter Zone 7.
+2106.172: OFFER ZONE: 16 s to reward
+2107.109: ACCEPT: 16 s to reward in WZ 3
+2107.109: Exit Zone 7.
+2107.109: Enter Zone 3.
+2108.141: WAIT ZONE: 16 s to reward
+2109.145: WAIT ZONE: 15 s to reward
+2110.147: WAIT ZONE: 14 s to reward
+2111.179: WAIT ZONE: 13 s to reward
+2112.178: WAIT ZONE: 12 s to reward
+2113.181: WAIT ZONE: 11 s to reward
+2114.180: WAIT ZONE: 10 s to reward
+2114.882: STEP solar arc
+2115.215: WAIT ZONE: 9 s to reward
+2116.216: WAIT ZONE: 8 s to reward
+2117.250: WAIT ZONE: 7 s to reward
+2118.286: WAIT ZONE: 6 s to reward
+2119.288: WAIT ZONE: 5 s to reward
+2120.320: WAIT ZONE: 4 s to reward
+2121.321: WAIT ZONE: 3 s to reward
+2122.357: WAIT ZONE: 2 s to reward
+2123.359: WAIT ZONE: 1 s to reward
+2123.402: REWARD: 3 pellets in WZ 3.
+2135.204: Exit Zone 3.
+2135.204: Enter Zone 7.
+2136.503: Exit Zone 7.
+2136.503: Enter Zone 9.
+2137.605: OFFER PRESENTED: 18 s at OZ 4
+2137.605: Exit Zone 9.
+2137.605: Enter Zone 8.
+2138.606: OFFER ZONE: 18 s to reward
+2139.141: ACCEPT: 18 s to reward in WZ 4
+2139.141: Exit Zone 8.
+2139.141: Enter Zone 4.
+2140.173: WAIT ZONE: 18 s to reward
+2140.609: STEP solar arc
+2141.177: WAIT ZONE: 17 s to reward
+2142.178: WAIT ZONE: 16 s to reward
+2143.177: WAIT ZONE: 15 s to reward
+2144.211: WAIT ZONE: 14 s to reward
+2145.246: WAIT ZONE: 13 s to reward
+2146.246: WAIT ZONE: 12 s to reward
+2147.248: WAIT ZONE: 11 s to reward
+2148.283: WAIT ZONE: 10 s to reward
+2149.285: WAIT ZONE: 9 s to reward
+2150.285: WAIT ZONE: 8 s to reward
+2151.286: WAIT ZONE: 7 s to reward
+2152.320: WAIT ZONE: 6 s to reward
+2153.322: WAIT ZONE: 5 s to reward
+2154.354: WAIT ZONE: 4 s to reward
+2155.358: WAIT ZONE: 3 s to reward
+2156.391: WAIT ZONE: 2 s to reward
+2157.423: WAIT ZONE: 1 s to reward
+2157.469: REWARD: 2 pellets in WZ 4.
+2165.765: Exit Zone 4.
+2165.765: Enter Zone 8.
+2166.336: STEP solar arc
+2166.669: Exit Zone 8.
+2166.669: Enter Zone 9.
+2167.402: OFFER PRESENTED: 32 s at OZ 1
+2167.402: Exit Zone 9.
+2167.402: Enter Zone 5.
+2168.403: OFFER ZONE: 32 s to reward
+2169.070: SKIP out of OZ 1
+2169.070: Exit Zone 5.
+2169.070: Enter Zone 9.
+2169.805: OFFER PRESENTED: 15 s at OZ 2
+2169.805: Exit Zone 9.
+2169.805: Enter Zone 6.
+2170.803: OFFER ZONE: 15 s to reward
+2171.838: OFFER ZONE: 15 s to reward
+2172.340: SKIP out of OZ 2
+2172.340: Exit Zone 6.
+2172.340: Enter Zone 9.
+2172.973: OFFER PRESENTED: 15 s at OZ 3
+2172.973: Exit Zone 9.
+2172.973: Enter Zone 7.
+2174.008: OFFER ZONE: 15 s to reward
+2174.410: ACCEPT: 15 s to reward in WZ 3
+2174.410: Exit Zone 7.
+2174.410: Enter Zone 3.
+2175.411: WAIT ZONE: 15 s to reward
+2176.413: WAIT ZONE: 14 s to reward
+2177.411: WAIT ZONE: 13 s to reward
+2178.414: WAIT ZONE: 12 s to reward
+2179.414: WAIT ZONE: 11 s to reward
+2180.448: WAIT ZONE: 10 s to reward
+2181.449: WAIT ZONE: 9 s to reward
+2182.481: WAIT ZONE: 8 s to reward
+2183.485: WAIT ZONE: 7 s to reward
+2184.487: WAIT ZONE: 6 s to reward
+2185.520: WAIT ZONE: 5 s to reward
+2186.519: WAIT ZONE: 4 s to reward
+2187.522: WAIT ZONE: 3 s to reward
+2188.556: WAIT ZONE: 2 s to reward
+2189.556: WAIT ZONE: 1 s to reward
+2189.600: REWARD: 3 pellets in WZ 3.
+2192.059: STEP solar arc
+2207.807: Exit Zone 3.
+2207.807: Enter Zone 7.
+2208.746: Exit Zone 7.
+2208.746: Enter Zone 9.
+2209.742: OFFER PRESENTED: 21 s at OZ 4
+2209.742: Exit Zone 9.
+2209.742: Enter Zone 8.
+2210.776: OFFER ZONE: 21 s to reward
+2211.813: OFFER ZONE: 21 s to reward
+2212.312: SKIP out of OZ 4
+2212.312: Exit Zone 8.
+2212.312: Enter Zone 9.
+2212.980: OFFER PRESENTED: 12 s at OZ 1
+2212.980: Exit Zone 9.
+2212.980: Enter Zone 5.
+2214.015: OFFER ZONE: 12 s to reward
+2215.050: OFFER ZONE: 12 s to reward
+2215.248: SKIP out of OZ 1
+2215.248: Exit Zone 5.
+2215.248: Enter Zone 9.
+2215.950: OFFER PRESENTED: 19 s at OZ 2
+2215.950: Exit Zone 9.
+2215.950: Enter Zone 6.
+2216.983: OFFER ZONE: 19 s to reward
+2217.784: STEP solar arc
+2218.020: OFFER ZONE: 19 s to reward
+2219.054: OFFER ZONE: 19 s to reward
+2220.090: OFFER ZONE: 19 s to reward
+2220.587: SKIP out of OZ 2
+2220.587: Exit Zone 6.
+2220.587: Enter Zone 9.
+2221.321: OFFER PRESENTED: 9 s at OZ 3
+2221.321: Exit Zone 9.
+2221.321: Enter Zone 7.
+2222.354: OFFER ZONE: 9 s to reward
+2223.089: ACCEPT: 9 s to reward in WZ 3
+2223.089: Exit Zone 7.
+2223.089: Enter Zone 3.
+2224.092: WAIT ZONE: 9 s to reward
+2225.095: WAIT ZONE: 8 s to reward
+2226.095: WAIT ZONE: 7 s to reward
+2227.095: WAIT ZONE: 6 s to reward
+2228.129: WAIT ZONE: 5 s to reward
+2229.129: WAIT ZONE: 4 s to reward
+2230.131: WAIT ZONE: 3 s to reward
+2231.133: WAIT ZONE: 2 s to reward
+2232.132: WAIT ZONE: 1 s to reward
+2232.175: REWARD: 3 pellets in WZ 3.
+2243.513: STEP solar arc
+2245.212: Exit Zone 3.
+2245.212: Enter Zone 7.
+2246.682: Exit Zone 7.
+2246.682: Enter Zone 9.
+2248.015: OFFER PRESENTED: 23 s at OZ 4
+2248.015: Exit Zone 9.
+2248.015: Enter Zone 8.
+2249.017: OFFER ZONE: 23 s to reward
+2250.049: OFFER ZONE: 23 s to reward
+2251.086: OFFER ZONE: 23 s to reward
+2251.954: SKIP out of OZ 4
+2251.954: Exit Zone 8.
+2251.954: Enter Zone 9.
+2255.058: OFFER PRESENTED: 27 s at OZ 1
+2255.058: Exit Zone 9.
+2255.058: Enter Zone 5.
+2256.089: OFFER ZONE: 27 s to reward
+2256.958: SKIP out of OZ 1
+2256.958: Exit Zone 5.
+2256.958: Enter Zone 9.
+2257.758: OFFER PRESENTED: 32 s at OZ 2
+2257.758: Exit Zone 9.
+2257.758: Enter Zone 6.
+2258.792: OFFER ZONE: 32 s to reward
+2259.827: OFFER ZONE: 32 s to reward
+2260.428: SKIP out of OZ 2
+2260.428: Exit Zone 6.
+2260.428: Enter Zone 9.
+2261.097: OFFER PRESENTED: 7 s at OZ 3
+2261.097: Exit Zone 9.
+2261.097: Enter Zone 7.
+2262.096: OFFER ZONE: 7 s to reward
+2262.766: ACCEPT: 7 s to reward in WZ 3
+2262.766: Exit Zone 7.
+2262.766: Enter Zone 3.
+2263.763: WAIT ZONE: 7 s to reward
+2264.797: WAIT ZONE: 6 s to reward
+2265.798: WAIT ZONE: 5 s to reward
+2266.802: WAIT ZONE: 4 s to reward
+2267.835: WAIT ZONE: 3 s to reward
+2268.836: WAIT ZONE: 2 s to reward
+2269.235: STEP solar arc
+2269.870: WAIT ZONE: 1 s to reward
+2269.914: REWARD: 3 pellets in WZ 3.
+2283.084: Exit Zone 3.
+2283.084: Enter Zone 7.
+2284.519: Exit Zone 7.
+2284.519: Enter Zone 9.
+2285.786: OFFER PRESENTED: 30 s at OZ 4
+2285.786: Exit Zone 9.
+2285.786: Enter Zone 8.
+2286.819: OFFER ZONE: 30 s to reward
+2287.856: OFFER ZONE: 30 s to reward
+2288.322: SKIP out of OZ 4
+2288.322: Exit Zone 8.
+2288.322: Enter Zone 9.
+2288.991: OFFER PRESENTED: 6 s at OZ 1
+2288.991: Exit Zone 9.
+2288.991: Enter Zone 5.
+2289.989: OFFER ZONE: 6 s to reward
+2290.191: ACCEPT: 6 s to reward in WZ 1
+2290.191: Exit Zone 5.
+2290.191: Enter Zone 1.
+2291.193: WAIT ZONE: 6 s to reward
+2292.195: WAIT ZONE: 5 s to reward
+2293.227: WAIT ZONE: 4 s to reward
+2294.262: WAIT ZONE: 3 s to reward
+2294.964: STEP solar arc
+2295.263: WAIT ZONE: 2 s to reward
+2296.262: WAIT ZONE: 1 s to reward
+2296.306: REWARD: 1 pellets in WZ 1.
+2307.810: Exit Zone 1.
+2307.810: Enter Zone 5.
+2308.543: Exit Zone 5.
+2308.543: Enter Zone 9.
+2309.277: OFFER PRESENTED: 21 s at OZ 2
+2309.277: Exit Zone 9.
+2309.277: Enter Zone 6.
+2310.277: OFFER ZONE: 21 s to reward
+2311.046: ACCEPT: 21 s to reward in WZ 2
+2311.046: Exit Zone 6.
+2311.046: Enter Zone 2.
+2312.080: WAIT ZONE: 21 s to reward
+2313.080: WAIT ZONE: 20 s to reward
+2314.083: WAIT ZONE: 19 s to reward
+2315.082: WAIT ZONE: 18 s to reward
+2316.083: WAIT ZONE: 17 s to reward
+2317.116: WAIT ZONE: 16 s to reward
+2318.152: WAIT ZONE: 15 s to reward
+2319.154: WAIT ZONE: 14 s to reward
+2320.154: WAIT ZONE: 13 s to reward
+2320.689: STEP solar arc
+2321.156: WAIT ZONE: 12 s to reward
+2322.156: WAIT ZONE: 11 s to reward
+2323.189: WAIT ZONE: 10 s to reward
+2324.191: WAIT ZONE: 9 s to reward
+2325.194: WAIT ZONE: 8 s to reward
+2326.195: WAIT ZONE: 7 s to reward
+2327.227: WAIT ZONE: 6 s to reward
+2328.228: WAIT ZONE: 5 s to reward
+2329.263: WAIT ZONE: 4 s to reward
+2330.265: WAIT ZONE: 3 s to reward
+2331.265: WAIT ZONE: 2 s to reward
+2332.265: WAIT ZONE: 1 s to reward
+2332.311: REWARD: 2 pellets in WZ 2.
+2346.414: STEP solar arc
+2350.519: Exit Zone 2.
+2350.519: Enter Zone 6.
+2351.685: Exit Zone 6.
+2351.685: Enter Zone 9.
+2352.354: OFFER PRESENTED: 39 s at OZ 3
+2352.354: Exit Zone 9.
+2352.354: Enter Zone 7.
+2353.389: OFFER ZONE: 39 s to reward
+2354.257: SKIP out of OZ 3
+2354.257: Exit Zone 7.
+2354.257: Enter Zone 9.
+2354.955: OFFER PRESENTED: 37 s at OZ 4
+2354.955: Exit Zone 9.
+2354.955: Enter Zone 8.
+2355.989: OFFER ZONE: 37 s to reward
+2357.024: OFFER ZONE: 37 s to reward
+2357.194: SKIP out of OZ 4
+2357.194: Exit Zone 8.
+2357.194: Enter Zone 9.
+2357.827: OFFER PRESENTED: 16 s at OZ 1
+2357.827: Exit Zone 9.
+2357.827: Enter Zone 5.
+2358.826: OFFER ZONE: 16 s to reward
+2359.863: OFFER ZONE: 16 s to reward
+2360.896: OFFER ZONE: 16 s to reward
+2361.697: SKIP out of OZ 1
+2361.697: Exit Zone 5.
+2361.697: Enter Zone 9.
+2362.464: OFFER PRESENTED: 5 s at OZ 2
+2362.464: Exit Zone 9.
+2362.464: Enter Zone 6.
+2363.496: OFFER ZONE: 5 s to reward
+2363.899: ACCEPT: 5 s to reward in WZ 2
+2363.899: Exit Zone 6.
+2363.899: Enter Zone 2.
+2364.898: WAIT ZONE: 5 s to reward
+2365.934: WAIT ZONE: 4 s to reward
+2366.936: WAIT ZONE: 3 s to reward
+2367.968: WAIT ZONE: 2 s to reward
+2368.969: WAIT ZONE: 1 s to reward
+2369.012: REWARD: 2 pellets in WZ 2.
+2372.140: STEP solar arc
+2382.815: Exit Zone 2.
+2382.815: Enter Zone 6.
+2383.684: Exit Zone 6.
+2383.684: Enter Zone 9.
+2384.351: OFFER PRESENTED: 37 s at OZ 3
+2384.351: Exit Zone 9.
+2384.351: Enter Zone 7.
+2385.385: OFFER ZONE: 37 s to reward
+2386.355: SKIP out of OZ 3
+2386.355: Exit Zone 7.
+2386.355: Enter Zone 9.
+2387.088: OFFER PRESENTED: 7 s at OZ 4
+2387.088: Exit Zone 9.
+2387.088: Enter Zone 8.
+2388.089: OFFER ZONE: 7 s to reward
+2388.132: ACCEPT: 7 s to reward in WZ 4
+2388.132: Exit Zone 8.
+2388.132: Enter Zone 4.
+2389.157: WAIT ZONE: 7 s to reward
+2390.190: WAIT ZONE: 6 s to reward
+2391.225: WAIT ZONE: 5 s to reward
+2392.227: WAIT ZONE: 4 s to reward
+2393.228: WAIT ZONE: 3 s to reward
+2394.261: WAIT ZONE: 2 s to reward
+2395.264: WAIT ZONE: 1 s to reward
+2395.306: REWARD: 2 pellets in WZ 4.
+2397.865: STEP solar arc
+2406.142: Exit Zone 4.
+2406.142: Enter Zone 8.
+2407.208: Exit Zone 8.
+2407.208: Enter Zone 9.
+2407.877: OFFER PRESENTED: 15 s at OZ 1
+2407.877: Exit Zone 9.
+2407.877: Enter Zone 5.
+2408.876: OFFER ZONE: 15 s to reward
+2409.546: SKIP out of OZ 1
+2409.546: Exit Zone 5.
+2409.546: Enter Zone 9.
+2410.446: OFFER PRESENTED: 36 s at OZ 2
+2410.446: Exit Zone 9.
+2410.446: Enter Zone 6.
+2411.446: OFFER ZONE: 36 s to reward
+2412.048: SKIP out of OZ 2
+2412.048: Exit Zone 6.
+2412.048: Enter Zone 9.
+2412.646: OFFER PRESENTED: 20 s at OZ 3
+2412.646: Exit Zone 9.
+2412.646: Enter Zone 7.
+2413.648: OFFER ZONE: 20 s to reward
+2414.682: ACCEPT: 20 s to reward in WZ 3
+2414.682: Exit Zone 7.
+2414.682: Enter Zone 3.
+2415.683: WAIT ZONE: 20 s to reward
+2416.717: WAIT ZONE: 19 s to reward
+2417.751: WAIT ZONE: 18 s to reward
+2418.755: WAIT ZONE: 17 s to reward
+2419.755: WAIT ZONE: 16 s to reward
+2420.756: WAIT ZONE: 15 s to reward
+2421.788: WAIT ZONE: 14 s to reward
+2422.790: WAIT ZONE: 13 s to reward
+2423.593: STEP solar arc
+2423.790: WAIT ZONE: 12 s to reward
+2424.793: WAIT ZONE: 11 s to reward
+2425.826: WAIT ZONE: 10 s to reward
+2426.829: WAIT ZONE: 9 s to reward
+2427.828: WAIT ZONE: 8 s to reward
+2428.863: WAIT ZONE: 7 s to reward
+2429.865: WAIT ZONE: 6 s to reward
+2430.867: WAIT ZONE: 5 s to reward
+2431.898: WAIT ZONE: 4 s to reward
+2432.933: WAIT ZONE: 3 s to reward
+2433.969: WAIT ZONE: 2 s to reward
+2434.968: WAIT ZONE: 1 s to reward
+2435.014: REWARD: 3 pellets in WZ 3.
+2449.316: STEP solar arc
+2454.355: Exit Zone 3.
+2454.355: Enter Zone 7.
+2455.825: Exit Zone 7.
+2455.825: Enter Zone 9.
+2457.024: OFFER PRESENTED: 36 s at OZ 4
+2457.024: Exit Zone 9.
+2457.024: Enter Zone 8.
+2458.058: OFFER ZONE: 36 s to reward
+2459.095: OFFER ZONE: 36 s to reward
+2459.194: SKIP out of OZ 4
+2459.194: Exit Zone 8.
+2459.194: Enter Zone 9.
+2459.929: OFFER PRESENTED: 25 s at OZ 1
+2459.929: Exit Zone 9.
+2459.929: Enter Zone 5.
+2460.962: OFFER ZONE: 25 s to reward
+2461.796: SKIP out of OZ 1
+2461.796: Exit Zone 5.
+2461.796: Enter Zone 9.
+2462.730: OFFER PRESENTED: 17 s at OZ 2
+2462.730: Exit Zone 9.
+2462.730: Enter Zone 6.
+2463.764: OFFER ZONE: 17 s to reward
+2464.798: OFFER ZONE: 17 s to reward
+2465.431: SKIP out of OZ 2
+2465.431: Exit Zone 6.
+2465.431: Enter Zone 9.
+2466.267: OFFER PRESENTED: 1 s at OZ 3
+2466.267: Exit Zone 9.
+2466.267: Enter Zone 7.
+2467.270: OFFER ZONE: 1 s to reward
+2468.102: ACCEPT: 1 s to reward in WZ 3
+2468.102: Exit Zone 7.
+2468.102: Enter Zone 3.
+2469.103: WAIT ZONE: 1 s to reward
+2469.148: REWARD: 3 pellets in WZ 3.
+2475.041: STEP solar arc
+2484.485: Exit Zone 3.
+2484.485: Enter Zone 7.
+2486.523: Exit Zone 7.
+2486.523: Enter Zone 9.
+2488.124: OFFER PRESENTED: 10 s at OZ 4
+2488.124: Exit Zone 9.
+2488.124: Enter Zone 8.
+2489.123: OFFER ZONE: 10 s to reward
+2489.491: ACCEPT: 10 s to reward in WZ 4
+2489.491: Exit Zone 8.
+2489.491: Enter Zone 4.
+2490.492: WAIT ZONE: 10 s to reward
+2491.493: WAIT ZONE: 9 s to reward
+2492.494: WAIT ZONE: 8 s to reward
+2493.494: WAIT ZONE: 7 s to reward
+2494.494: WAIT ZONE: 6 s to reward
+2495.529: WAIT ZONE: 5 s to reward
+2496.531: WAIT ZONE: 4 s to reward
+2497.530: WAIT ZONE: 3 s to reward
+2498.567: WAIT ZONE: 2 s to reward
+2499.599: WAIT ZONE: 1 s to reward
+2499.642: REWARD: 2 pellets in WZ 4.
+2500.769: STEP solar arc
+2508.575: Exit Zone 4.
+2508.575: Enter Zone 8.
+2509.914: Exit Zone 8.
+2509.914: Enter Zone 9.
+2510.812: OFFER PRESENTED: 22 s at OZ 1
+2510.812: Exit Zone 9.
+2510.812: Enter Zone 5.
+2511.814: OFFER ZONE: 22 s to reward
+2512.547: SKIP out of OZ 1
+2512.547: Exit Zone 5.
+2512.547: Enter Zone 9.
+2513.347: OFFER PRESENTED: 2 s at OZ 2
+2513.347: Exit Zone 9.
+2513.347: Enter Zone 6.
+2514.382: OFFER ZONE: 2 s to reward
+2514.882: ACCEPT: 2 s to reward in WZ 2
+2514.882: Exit Zone 6.
+2514.882: Enter Zone 2.
+2515.883: WAIT ZONE: 2 s to reward
+2516.917: WAIT ZONE: 1 s to reward
+2516.962: REWARD: 2 pellets in WZ 2.
+2526.494: STEP solar arc
+2532.001: Exit Zone 2.
+2532.001: Enter Zone 6.
+2533.470: Exit Zone 6.
+2533.470: Enter Zone 9.
+2534.469: OFFER PRESENTED: 8 s at OZ 3
+2534.469: Exit Zone 9.
+2534.469: Enter Zone 7.
+2535.471: OFFER ZONE: 8 s to reward
+2536.504: OFFER ZONE: 8 s to reward
+2537.541: OFFER ZONE: 8 s to reward
+2538.575: OFFER ZONE: 8 s to reward
+2539.606: OFFER ZONE: 8 s to reward
+2540.643: OFFER ZONE: 8 s to reward
+2541.376: ACCEPT: 8 s to reward in WZ 3
+2541.376: Exit Zone 7.
+2541.376: Enter Zone 3.
+2542.376: WAIT ZONE: 8 s to reward
+2543.379: WAIT ZONE: 7 s to reward
+2544.411: WAIT ZONE: 6 s to reward
+2545.412: WAIT ZONE: 5 s to reward
+2546.447: WAIT ZONE: 4 s to reward
+2547.481: WAIT ZONE: 3 s to reward
+2548.483: WAIT ZONE: 2 s to reward
+2549.484: WAIT ZONE: 1 s to reward
+2549.528: REWARD: 3 pellets in WZ 3.
+2552.220: STEP solar arc
+2563.964: Exit Zone 3.
+2563.964: Enter Zone 7.
+2566.567: Exit Zone 7.
+2566.567: Enter Zone 9.
+2568.335: OFFER PRESENTED: 6 s at OZ 4
+2568.335: Exit Zone 9.
+2568.335: Enter Zone 8.
+2569.338: OFFER ZONE: 6 s to reward
+2569.706: ACCEPT: 6 s to reward in WZ 4
+2569.706: Exit Zone 8.
+2569.706: Enter Zone 4.
+2570.704: WAIT ZONE: 6 s to reward
+2571.709: WAIT ZONE: 5 s to reward
+2572.709: WAIT ZONE: 4 s to reward
+2573.710: WAIT ZONE: 3 s to reward
+2574.710: WAIT ZONE: 2 s to reward
+2575.711: WAIT ZONE: 1 s to reward
+2575.753: REWARD: 2 pellets in WZ 4.
+2577.948: STEP solar arc
+2593.866: Exit Zone 4.
+2593.866: Enter Zone 8.
+2595.932: Exit Zone 8.
+2595.932: Enter Zone 9.
+2596.864: OFFER PRESENTED: 12 s at OZ 1
+2596.864: Exit Zone 9.
+2596.864: Enter Zone 5.
+2597.899: OFFER ZONE: 12 s to reward
+2598.936: OFFER ZONE: 12 s to reward
+2599.602: SKIP out of OZ 1
+2599.602: Exit Zone 5.
+2599.602: Enter Zone 9.
+2600.503: OFFER PRESENTED: 32 s at OZ 2
+2600.503: Exit Zone 9.
+2600.503: Enter Zone 6.
+2601.537: OFFER ZONE: 32 s to reward
+2602.269: SKIP out of OZ 2
+2602.269: Exit Zone 6.
+2602.269: Enter Zone 9.
+2603.072: OFFER PRESENTED: 4 s at OZ 3
+2603.072: Exit Zone 9.
+2603.072: Enter Zone 7.
+2603.671: STEP solar arc
+2604.106: OFFER ZONE: 4 s to reward
+2604.672: ACCEPT: 4 s to reward in WZ 3
+2604.672: Exit Zone 7.
+2604.672: Enter Zone 3.
+2605.673: WAIT ZONE: 4 s to reward
+2606.677: WAIT ZONE: 3 s to reward
+2607.707: WAIT ZONE: 2 s to reward
+2608.743: WAIT ZONE: 1 s to reward
+2608.787: REWARD: 3 pellets in WZ 3.
+2624.193: Exit Zone 3.
+2624.193: Enter Zone 7.
+2629.397: STEP solar arc
+2655.126: STEP solar arc
+2675.077: Exit Zone 7.
+2675.077: Enter Zone 9.
+2677.214: OFFER PRESENTED: 11 s at OZ 4
+2677.214: Exit Zone 9.
+2677.214: Enter Zone 8.
+2678.246: OFFER ZONE: 11 s to reward
+2679.282: OFFER ZONE: 11 s to reward
+2680.316: OFFER ZONE: 11 s to reward
+2680.849: STEP solar arc
+2680.883: ACCEPT: 11 s to reward in WZ 4
+2680.883: Exit Zone 8.
+2680.883: Enter Zone 4.
+2681.883: WAIT ZONE: 11 s to reward
+2682.916: WAIT ZONE: 10 s to reward
+2683.951: WAIT ZONE: 9 s to reward
+2684.954: WAIT ZONE: 8 s to reward
+2685.956: WAIT ZONE: 7 s to reward
+2686.955: WAIT ZONE: 6 s to reward
+2687.990: WAIT ZONE: 5 s to reward
+2688.989: WAIT ZONE: 4 s to reward
+2689.990: WAIT ZONE: 3 s to reward
+2690.992: WAIT ZONE: 2 s to reward
+2691.994: WAIT ZONE: 1 s to reward
+2692.037: REWARD: 2 pellets in WZ 4.
+2706.574: STEP solar arc
+2711.180: Exit Zone 4.
+2711.180: Enter Zone 8.
+2719.720: Exit Zone 8.
+2719.720: Enter Zone 9.
+2721.055: OFFER PRESENTED: 1 s at OZ 1
+2721.055: Exit Zone 9.
+2721.055: Enter Zone 5.
+2722.057: OFFER ZONE: 1 s to reward
+2723.093: OFFER ZONE: 1 s to reward
+2723.359: ACCEPT: 1 s to reward in WZ 1
+2723.359: Exit Zone 5.
+2723.359: Enter Zone 1.
+2724.360: WAIT ZONE: 1 s to reward
+2724.401: REWARD: 1 pellets in WZ 1.
+2732.300: STEP solar arc
+2746.384: Exit Zone 1.
+2746.384: Enter Zone 5.
+2756.826: Session complete
