@@ -13,7 +13,7 @@ end
     b = glmfit(delays, choices, 'binomial', 'link', 'logit');
 
     % glmfit returns coefficients 'b' for the linear model: b(1) + b(2)*x
-    % convert these back to the parameters of your sigmoid function:
+    % convert these back to the parameters of sigmoid function:
     % 1 / (1 + exp(-k * (x - x0)))
     
     k = b(2);       % The slope parameter 'k' is simply the coefficient of x.
